@@ -1,28 +1,28 @@
 # Texture / Material / Rendering Techniques
 
-*29 styles in this family (4 flagship). Generated from `scripts/style_catalog.json` — the single source of truth.*
+*31 styles in this family (6 flagship). Generated from `scripts/style_catalog.json` — the single source of truth.*
 
 Surface treatments that can be a full aesthetic or an accent layer: holographic, duotone, halftone, risograph, glitch, ASCII/CRT, isometric, low-poly, pixel, grain. Many are print or display artifacts turned into deliberate style.
 
 > **How to apply this family.** **Decide up front: full treatment or accent?** A halftone hero is different from a halftone everywhere. Textures read as intentional when they're systematized (one grain, one dot size, one glitch behavior) and cheap when sprinkled randomly. Keep text on a clean layer.
 
 ## Contents
-- [ASCII / Terminal / TUI](#ascii--terminal--tui) ⭐
-- [Glitch Art](#glitch-art) ⭐
-- [Holographic / Iridescent](#holographic--iridescent) ⭐
-- [Risograph](#risograph) ⭐
 - [Airbrush / 70s-80s Illustration](#airbrush--70s-80s-illustration)
+- [ASCII / Terminal / TUI](#ascii--terminal--tui) ⭐
+- [Batik](#batik) ⭐
 - [Blueprint / Technical Drawing](#blueprint--technical-drawing)
-- [CRT / Scanline / Retro Monitor](#crt--scanline--retro-monitor)
 - [Chrome / Liquid Metal](#chrome--liquid-metal)
 - [Comic / Manga](#comic--manga)
+- [CRT / Scanline / Retro Monitor](#crt--scanline--retro-monitor)
 - [Cyanotype](#cyanotype)
 - [Duotone](#duotone)
 - [Engraving / Line Art](#engraving--line-art)
 - [Film Grain / Noise](#film-grain--noise)
+- [Glitch Art](#glitch-art) ⭐
 - [Grainy Gradient](#grainy-gradient)
 - [Halftone](#halftone)
 - [Hand-Drawn / Sketch](#hand-drawn--sketch)
+- [Holographic / Iridescent](#holographic--iridescent) ⭐
 - [Isometric](#isometric)
 - [Lo-fi Wireframe](#lo-fi-wireframe)
 - [Low Poly](#low-poly)
@@ -30,12 +30,14 @@ Surface treatments that can be a full aesthetic or an accent layer: holographic,
 - [Neon Sign / Tube](#neon-sign--tube)
 - [Papercut / Paper Collage](#papercut--paper-collage)
 - [Pixel Art / 8-bit](#pixel-art--8-bit)
+- [Risograph](#risograph) ⭐
 - [Stipple / Pointillism](#stipple--pointillism)
 - [Terrazzo](#terrazzo)
 - [Textile / Knit / Embroidery](#textile--knit--embroidery)
 - [Thermal / Infrared](#thermal--infrared)
 - [VHS / Analog Video](#vhs--analog-video)
 - [Voxel Art](#voxel-art)
+- [Woodcut / Linocut](#woodcut--linocut) ⭐
 
 ---
 
@@ -558,5 +560,39 @@ Surface treatments that can be a full aesthetic or an accent layer: holographic,
 **Reference example.** Minecraft; MagicaVoxel dioramas.
 
 **Don't confuse with:** pixel-art, low-poly.
+
+---
+
+### Batik  ⭐ *flagship — full spec in [00-flagship-implementation-specs/batik.md](00-flagship-implementation-specs/batik.md)*
+*Aliases:* wax-resist dyeing, tulis, cap batik  
+*Slug:* `batik` · *Era:* 6th century–present
+
+**Origin.** Wax-resist textile dyeing practiced across Indonesia (especially Java), Malaysia, and West Africa.
+
+**Defining traits.**
+- Intricate repeating organic/geometric pattern (florals, parang, kawung motifs)
+- Fine crackle/veining lines from wax-resist cracking during dyeing
+- Warm indigo/rust/ochre dye palette on a natural cloth ground
+
+**Reference example.** Javanese tulis (hand-drawn) batik sarongs; Yogyakarta and Solo court batik patterns; West African wax-print cloth.
+
+**Don't confuse with:** textile-knit-embroidery, terrazzo, marble.
+
+---
+
+### Woodcut / Linocut  ⭐ *flagship — full spec in [00-flagship-implementation-specs/woodcut-linocut.md](00-flagship-implementation-specs/woodcut-linocut.md)*
+*Aliases:* relief print, block print, linocut, woodblock (Western)  
+*Slug:* `woodcut-linocut` · *Era:* 15th century–present
+
+**Origin.** Relief printmaking practiced across Europe and the Americas: an image carved into wood or linoleum, inked, and pressed onto paper.
+
+**Defining traits.**
+- Bold, thick, hand-carved black outlines on every shape
+- Visible gouge/cut-stroke texture filling color areas instead of flat fills
+- High-contrast, limited palette: black/cream plus at most one spot color
+
+**Reference example.** Albrecht Dürer's woodcut prints; WPA-era American relief posters; contemporary linocut protest-poster illustration.
+
+**Don't confuse with:** ukiyo-e, risograph, papercut.
 
 ---

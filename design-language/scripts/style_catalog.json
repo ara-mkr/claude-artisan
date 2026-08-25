@@ -2,8 +2,8 @@
   "meta": {
     "name": "Design Language Catalog",
     "version": "1.0.0",
-    "count": 199,
-    "flagship_count": 199,
+    "count": 224,
+    "flagship_count": 224,
     "categories": {
       "morphism": "Morphism / tactile-dimensional",
       "glass": "Glass & transparency family",
@@ -32,123 +32,793 @@
     {
       "slug": "afrofuturism",
       "name": "Afrofuturism",
-      "aliases": ["African futurism", "Black futurist design"],
+      "aliases": [
+        "African futurism",
+        "Black futurist design"
+      ],
       "category": "retrofuturism",
       "era": "1950s-present",
       "origin": "A Black cultural and artistic movement connecting the African diaspora with speculative technology, myth, and future-making.",
-      "traits": ["Celestial black grounds with sun-gold and electric color", "Strong radial systems, constellations, and orbit lines", "A future that references lineage, craft, and celebration"],
+      "traits": [
+        "Celestial black grounds with sun-gold and electric color",
+        "Strong radial systems, constellations, and orbit lines",
+        "A future that references lineage, craft, and celebration"
+      ],
       "example": "Sun Ra's cosmic visual language; the Afrofuturist world-building of Wakanda.",
-      "confuse_with": ["cyberpunk", "atompunk", "solarpunk"],
+      "confuse_with": [
+        "cyberpunk",
+        "atompunk",
+        "solarpunk"
+      ],
       "flagship": true,
-      "tokens": {"color":{"bg":"#100c1b","surface":"#1d1630","surface-2":"#2c2145","text":"#fff8df","text-muted":"#d3c6b2","primary":"#f4b942","accent":"#2dd4bf","violet":"#a78bfa"},"radius":{"sm":"4px","md":"12px","lg":"24px","pill":"999px"},"shadow":{"glow":"0 0 0 1px rgba(244,185,66,.45), 0 18px 45px rgba(0,0,0,.35)","orbit":"0 0 28px rgba(45,212,191,.22)"},"blur":{},"font":{"sans":"Inter, system-ui, sans-serif","display":"Georgia, serif","mono":"ui-monospace, monospace"},"text":{"xs":".75rem","sm":".875rem","base":"1rem","lg":"1.125rem","xl":"1.375rem","2xl":"1.75rem","3xl":"2.25rem","4xl":"3rem","5xl":"4rem"},"space":{"1":"4px","2":"8px","3":"12px","4":"16px","6":"24px","8":"32px","12":"48px","16":"64px","24":"96px"},"ease":{"standard":"cubic-bezier(.22,.61,.36,1)"},"extra":{"constellation":"radial-gradient(circle at 20% 15%, #f4b942 0 1px, transparent 2px), radial-gradient(circle at 78% 34%, #2dd4bf 0 1px, transparent 2px)"}}},
+      "tokens": {
+        "color": {
+          "bg": "#100c1b",
+          "surface": "#1d1630",
+          "surface-2": "#2c2145",
+          "text": "#fff8df",
+          "text-muted": "#d3c6b2",
+          "primary": "#f4b942",
+          "accent": "#2dd4bf",
+          "violet": "#a78bfa"
+        },
+        "radius": {
+          "sm": "4px",
+          "md": "12px",
+          "lg": "24px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "glow": "0 0 0 1px rgba(244,185,66,.45), 0 18px 45px rgba(0,0,0,.35)",
+          "orbit": "0 0 28px rgba(45,212,191,.22)"
+        },
+        "blur": {},
+        "font": {
+          "sans": "Inter, system-ui, sans-serif",
+          "display": "Georgia, serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": ".75rem",
+          "sm": ".875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(.22,.61,.36,1)"
+        },
+        "extra": {
+          "constellation": "radial-gradient(circle at 20% 15%, #f4b942 0 1px, transparent 2px), radial-gradient(circle at 78% 34%, #2dd4bf 0 1px, transparent 2px)"
+        }
+      }
+    },
     {
       "slug": "film-noir",
       "name": "Film Noir",
-      "aliases": ["noir", "detective noir"],
+      "aliases": [
+        "noir",
+        "detective noir"
+      ],
       "category": "historical",
       "era": "1940s-1950s revival",
       "origin": "Postwar American crime cinema shaped by German Expressionist lighting, hard-boiled fiction, and urban shadows.",
-      "traits": ["High-contrast black, smoke, and cream", "Venetian-blind stripes and hard pools of light", "Editorial crime-file typography and precise red evidence marks"],
+      "traits": [
+        "High-contrast black, smoke, and cream",
+        "Venetian-blind stripes and hard pools of light",
+        "Editorial crime-file typography and precise red evidence marks"
+      ],
       "example": "The Third Man, Double Indemnity, and Saul Bass-inspired title treatments.",
-      "confuse_with": ["dark-academia", "linear-dark", "goth"],
+      "confuse_with": [
+        "dark-academia",
+        "linear-dark",
+        "goth"
+      ],
       "flagship": true,
-      "tokens": {"color":{"bg":"#111111","surface":"#1b1b1b","surface-2":"#292929","text":"#f5eedc","text-muted":"#c9c0ac","primary":"#e8dfc9","accent":"#bb342f","smoke":"#78736a"},"radius":{"sm":"0","md":"2px","lg":"4px","pill":"999px"},"shadow":{"hard":"8px 8px 0 #050505","light":"0 0 0 1px rgba(245,238,220,.28)"},"blur":{},"font":{"sans":"Arial, Helvetica, sans-serif","display":"Georgia, 'Times New Roman', serif","mono":"'Courier New', monospace"},"text":{"xs":".75rem","sm":".875rem","base":"1rem","lg":"1.125rem","xl":"1.375rem","2xl":"1.75rem","3xl":"2.25rem","4xl":"3rem","5xl":"4rem"},"space":{"1":"4px","2":"8px","3":"12px","4":"16px","6":"24px","8":"32px","12":"48px","16":"64px","24":"96px"},"ease":{"standard":"cubic-bezier(.2,.8,.2,1)"},"extra":{"blind-stripes":"repeating-linear-gradient(145deg, transparent 0 15px, rgba(245,238,220,.08) 16px 18px)"}}},
+      "tokens": {
+        "color": {
+          "bg": "#111111",
+          "surface": "#1b1b1b",
+          "surface-2": "#292929",
+          "text": "#f5eedc",
+          "text-muted": "#c9c0ac",
+          "primary": "#e8dfc9",
+          "accent": "#bb342f",
+          "smoke": "#78736a"
+        },
+        "radius": {
+          "sm": "0",
+          "md": "2px",
+          "lg": "4px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "hard": "8px 8px 0 #050505",
+          "light": "0 0 0 1px rgba(245,238,220,.28)"
+        },
+        "blur": {},
+        "font": {
+          "sans": "Arial, Helvetica, sans-serif",
+          "display": "Georgia, 'Times New Roman', serif",
+          "mono": "'Courier New', monospace"
+        },
+        "text": {
+          "xs": ".75rem",
+          "sm": ".875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(.2,.8,.2,1)"
+        },
+        "extra": {
+          "blind-stripes": "repeating-linear-gradient(145deg, transparent 0 15px, rgba(245,238,220,.08) 16px 18px)"
+        }
+      }
+    },
     {
       "slug": "islamic-geometric",
       "name": "Islamic Geometric",
-      "aliases": ["girih", "geometric arabesque"],
+      "aliases": [
+        "girih",
+        "geometric arabesque"
+      ],
       "category": "historical",
       "era": "8th century-present",
       "origin": "Geometric ornament traditions across the Islamic world, built through repeated stars, polygons, and interlaced bands.",
-      "traits": ["Measured star and polygon tessellations", "Ink, lapis, turquoise, and warm parchment", "Symmetry and repetition used as structural rhythm"],
+      "traits": [
+        "Measured star and polygon tessellations",
+        "Ink, lapis, turquoise, and warm parchment",
+        "Symmetry and repetition used as structural rhythm"
+      ],
       "example": "Girih tilework at the Darb-i Imam shrine and Moorish geometric decoration at the Alhambra.",
-      "confuse_with": ["art-nouveau", "art-deco", "mosaic"],
+      "confuse_with": [
+        "art-nouveau",
+        "art-deco",
+        "mosaic"
+      ],
       "flagship": true,
-      "tokens": {"color":{"bg":"#f6eddb","surface":"#fffaf0","surface-2":"#e6d9be","text":"#173a3a","text-muted":"#49625e","primary":"#066c72","accent":"#c69332","lapis":"#214f87"},"radius":{"sm":"0","md":"2px","lg":"4px","pill":"999px"},"shadow":{"tile":"0 1px 0 #fffaf0 inset, 0 6px 18px rgba(23,58,58,.14)","inlay":"0 0 0 2px #c69332 inset"},"blur":{},"font":{"sans":"Arial, Helvetica, sans-serif","display":"Georgia, serif","mono":"ui-monospace, monospace"},"text":{"xs":".75rem","sm":".875rem","base":"1rem","lg":"1.125rem","xl":"1.375rem","2xl":"1.75rem","3xl":"2.25rem","4xl":"3rem","5xl":"4rem"},"space":{"1":"4px","2":"8px","3":"12px","4":"16px","6":"24px","8":"32px","12":"48px","16":"64px","24":"96px"},"ease":{"standard":"cubic-bezier(.2,.7,.2,1)"},"extra":{"star-grid":"conic-gradient(from 30deg at 50% 50%, #066c72 0 30deg, transparent 31deg 60deg, #c69332 61deg 90deg, transparent 91deg 120deg, #214f87 121deg 150deg, transparent 151deg 180deg)"}}},
+      "tokens": {
+        "color": {
+          "bg": "#f6eddb",
+          "surface": "#fffaf0",
+          "surface-2": "#e6d9be",
+          "text": "#173a3a",
+          "text-muted": "#49625e",
+          "primary": "#066c72",
+          "accent": "#c69332",
+          "lapis": "#214f87"
+        },
+        "radius": {
+          "sm": "0",
+          "md": "2px",
+          "lg": "4px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "tile": "0 1px 0 #fffaf0 inset, 0 6px 18px rgba(23,58,58,.14)",
+          "inlay": "0 0 0 2px #c69332 inset"
+        },
+        "blur": {},
+        "font": {
+          "sans": "Arial, Helvetica, sans-serif",
+          "display": "Georgia, serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": ".75rem",
+          "sm": ".875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(.2,.7,.2,1)"
+        },
+        "extra": {
+          "star-grid": "conic-gradient(from 30deg at 50% 50%, #066c72 0 30deg, transparent 31deg 60deg, #c69332 61deg 90deg, transparent 91deg 120deg, #214f87 121deg 150deg, transparent 151deg 180deg)"
+        }
+      }
+    },
     {
       "slug": "kinetic-typography",
       "name": "Kinetic Typography",
-      "aliases": ["motion type", "animated type"],
+      "aliases": [
+        "motion type",
+        "animated type"
+      ],
       "category": "minimal-organic",
       "era": "1950s-present",
       "origin": "Motion-graphics lettering that turns scale, rhythm, and timing into the primary visual language.",
-      "traits": ["Oversized type is the interface", "Sharp typographic contrast and directional rules", "Motion is purposeful, legible, and optional"],
+      "traits": [
+        "Oversized type is the interface",
+        "Sharp typographic contrast and directional rules",
+        "Motion is purposeful, legible, and optional"
+      ],
       "example": "Saul Bass title sequences and contemporary variable-font motion systems.",
-      "confuse_with": ["typographic", "swiss-design", "editorial-layout"],
+      "confuse_with": [
+        "typographic",
+        "swiss-design",
+        "editorial-layout"
+      ],
       "flagship": true,
-      "tokens": {"color":{"bg":"#f8f6ef","surface":"#ffffff","surface-2":"#e9e5da","text":"#121212","text-muted":"#5d5b55","primary":"#ff3b30","accent":"#1455d9","lime":"#c8ff00"},"radius":{"sm":"0","md":"0","lg":"0","pill":"0"},"shadow":{"type":"6px 6px 0 #121212","rule":"0 2px 0 #121212"},"blur":{},"font":{"sans":"Arial Black, Arial, sans-serif","display":"Arial Black, Arial, sans-serif","mono":"ui-monospace, monospace"},"text":{"xs":".75rem","sm":".875rem","base":"1rem","lg":"1.125rem","xl":"1.375rem","2xl":"1.75rem","3xl":"2.25rem","4xl":"3rem","5xl":"4rem"},"space":{"1":"4px","2":"8px","3":"12px","4":"16px","6":"24px","8":"32px","12":"48px","16":"64px","24":"96px"},"ease":{"standard":"cubic-bezier(.16,1,.3,1)"},"extra":{"marquee-gradient":"linear-gradient(90deg, #ff3b30, #c8ff00, #1455d9, #ff3b30)"}}},
+      "tokens": {
+        "color": {
+          "bg": "#f8f6ef",
+          "surface": "#ffffff",
+          "surface-2": "#e9e5da",
+          "text": "#121212",
+          "text-muted": "#5d5b55",
+          "primary": "#ff3b30",
+          "accent": "#1455d9",
+          "lime": "#c8ff00"
+        },
+        "radius": {
+          "sm": "0",
+          "md": "0",
+          "lg": "0",
+          "pill": "0"
+        },
+        "shadow": {
+          "type": "6px 6px 0 #121212",
+          "rule": "0 2px 0 #121212"
+        },
+        "blur": {},
+        "font": {
+          "sans": "Arial Black, Arial, sans-serif",
+          "display": "Arial Black, Arial, sans-serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": ".75rem",
+          "sm": ".875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(.16,1,.3,1)"
+        },
+        "extra": {
+          "marquee-gradient": "linear-gradient(90deg, #ff3b30, #c8ff00, #1455d9, #ff3b30)"
+        }
+      }
+    },
     {
       "slug": "lowrider",
       "name": "Lowrider",
-      "aliases": ["lowrider art", "Chicano lowrider"],
+      "aliases": [
+        "lowrider art",
+        "Chicano lowrider"
+      ],
       "category": "niche",
       "era": "1940s-present",
       "origin": "Chicano car culture and visual art, especially custom cars, pinstriping, murals, and Old English lettering.",
-      "traits": ["Candy paint, chrome, and deep sunset color", "Pinstripes, ornamental frames, and hand-lettered display type", "Celebratory crafted detail rather than generic retro decoration"],
+      "traits": [
+        "Candy paint, chrome, and deep sunset color",
+        "Pinstripes, ornamental frames, and hand-lettered display type",
+        "Celebratory crafted detail rather than generic retro decoration"
+      ],
       "example": "Southern California lowrider car shows, custom paint, and Chicano mural traditions.",
-      "confuse_with": ["americana-diner", "mcbling", "chrome-metal"],
+      "confuse_with": [
+        "americana-diner",
+        "mcbling",
+        "chrome-metal"
+      ],
       "flagship": true,
-      "tokens": {"color":{"bg":"#25071c","surface":"#3c0d30","surface-2":"#64143e","text":"#fff1d6","text-muted":"#e2b8c8","primary":"#f05a9f","accent":"#48d7df","gold":"#e6bc55"},"radius":{"sm":"2px","md":"8px","lg":"18px","pill":"999px"},"shadow":{"candy":"0 2px 0 rgba(255,255,255,.35) inset, 0 12px 28px rgba(0,0,0,.35)","chrome":"0 0 0 1px #e6bc55, 0 0 0 4px #3c0d30, 0 0 0 5px #48d7df"},"blur":{},"font":{"sans":"Arial, Helvetica, sans-serif","display":"Georgia, serif","mono":"ui-monospace, monospace"},"text":{"xs":".75rem","sm":".875rem","base":"1rem","lg":"1.125rem","xl":"1.375rem","2xl":"1.75rem","3xl":"2.25rem","4xl":"3rem","5xl":"4rem"},"space":{"1":"4px","2":"8px","3":"12px","4":"16px","6":"24px","8":"32px","12":"48px","16":"64px","24":"96px"},"ease":{"standard":"cubic-bezier(.2,.8,.2,1)"},"extra":{"candy-gradient":"linear-gradient(135deg, #f05a9f, #64143e 52%, #48d7df)"}}},
+      "tokens": {
+        "color": {
+          "bg": "#25071c",
+          "surface": "#3c0d30",
+          "surface-2": "#64143e",
+          "text": "#fff1d6",
+          "text-muted": "#e2b8c8",
+          "primary": "#f05a9f",
+          "accent": "#48d7df",
+          "gold": "#e6bc55"
+        },
+        "radius": {
+          "sm": "2px",
+          "md": "8px",
+          "lg": "18px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "candy": "0 2px 0 rgba(255,255,255,.35) inset, 0 12px 28px rgba(0,0,0,.35)",
+          "chrome": "0 0 0 1px #e6bc55, 0 0 0 4px #3c0d30, 0 0 0 5px #48d7df"
+        },
+        "blur": {},
+        "font": {
+          "sans": "Arial, Helvetica, sans-serif",
+          "display": "Georgia, serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": ".75rem",
+          "sm": ".875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(.2,.8,.2,1)"
+        },
+        "extra": {
+          "candy-gradient": "linear-gradient(135deg, #f05a9f, #64143e 52%, #48d7df)"
+        }
+      }
+    },
     {
       "slug": "monastic-minimalism",
       "name": "Monastic Minimalism",
-      "aliases": ["monastic design", "contemplative minimalism"],
+      "aliases": [
+        "monastic design",
+        "contemplative minimalism"
+      ],
       "category": "minimal-organic",
       "era": "contemporary",
       "origin": "A contemporary digital interpretation of monastic architecture and objects: quiet materials, ritual spacing, and disciplined restraint.",
-      "traits": ["Limestone, ink, and a single oxidized-metal accent", "Deep whitespace and measured vertical rhythm", "Tactile rules and recessed surfaces instead of decoration"],
+      "traits": [
+        "Limestone, ink, and a single oxidized-metal accent",
+        "Deep whitespace and measured vertical rhythm",
+        "Tactile rules and recessed surfaces instead of decoration"
+      ],
       "example": "Contemporary monastery architecture and restrained editorial identities for cultural institutions.",
-      "confuse_with": ["minimalism", "zen-wabisabi", "quiet-luxury"],
+      "confuse_with": [
+        "minimalism",
+        "zen-wabisabi",
+        "quiet-luxury"
+      ],
       "flagship": true,
-      "tokens": {"color":{"bg":"#e9e6de","surface":"#f6f4ee","surface-2":"#d8d3c8","text":"#292822","text-muted":"#6b685f","primary":"#515c4d","accent":"#8f3e32","stone":"#b9b3a7"},"radius":{"sm":"0","md":"2px","lg":"4px","pill":"999px"},"shadow":{"recessed":"inset 0 1px 2px rgba(41,40,34,.16)","quiet":"0 8px 20px rgba(41,40,34,.08)"},"blur":{},"font":{"sans":"Arial, Helvetica, sans-serif","display":"Georgia, serif","mono":"ui-monospace, monospace"},"text":{"xs":".75rem","sm":".875rem","base":"1rem","lg":"1.125rem","xl":"1.375rem","2xl":"1.75rem","3xl":"2.25rem","4xl":"3rem","5xl":"4rem"},"space":{"1":"4px","2":"8px","3":"12px","4":"16px","6":"24px","8":"32px","12":"48px","16":"64px","24":"96px"},"ease":{"standard":"cubic-bezier(.4,0,.2,1)"},"extra":{"rule":"linear-gradient(90deg, transparent, #b9b3a7, transparent)"}}},
+      "tokens": {
+        "color": {
+          "bg": "#e9e6de",
+          "surface": "#f6f4ee",
+          "surface-2": "#d8d3c8",
+          "text": "#292822",
+          "text-muted": "#6b685f",
+          "primary": "#515c4d",
+          "accent": "#8f3e32",
+          "stone": "#b9b3a7"
+        },
+        "radius": {
+          "sm": "0",
+          "md": "2px",
+          "lg": "4px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "recessed": "inset 0 1px 2px rgba(41,40,34,.16)",
+          "quiet": "0 8px 20px rgba(41,40,34,.08)"
+        },
+        "blur": {},
+        "font": {
+          "sans": "Arial, Helvetica, sans-serif",
+          "display": "Georgia, serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": ".75rem",
+          "sm": ".875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(.4,0,.2,1)"
+        },
+        "extra": {
+          "rule": "linear-gradient(90deg, transparent, #b9b3a7, transparent)"
+        }
+      }
+    },
     {
       "slug": "space-western",
       "name": "Space Western",
-      "aliases": ["cosmic western", "sci-fi western"],
+      "aliases": [
+        "cosmic western",
+        "sci-fi western"
+      ],
       "category": "retrofuturism",
       "era": "1950s-present",
       "origin": "Science-fiction storytelling that borrows frontier motifs: dusty horizons, saloons, wanted posters, and practical spacecraft.",
-      "traits": ["Dusty desert neutrals against nocturnal space", "Stenciled utility type and star-map details", "Weathered panels, stamped labels, and frontier red"],
+      "traits": [
+        "Dusty desert neutrals against nocturnal space",
+        "Stenciled utility type and star-map details",
+        "Weathered panels, stamped labels, and frontier red"
+      ],
       "example": "Cowboy Bebop, Firefly, and the lived-in machinery of frontier science fiction.",
-      "confuse_with": ["atompunk", "cassette-futurism", "dieselpunk"],
+      "confuse_with": [
+        "atompunk",
+        "cassette-futurism",
+        "dieselpunk"
+      ],
       "flagship": true,
-      "tokens": {"color":{"bg":"#17151a","surface":"#272129","surface-2":"#44363a","text":"#f5e5c8","text-muted":"#c6ae91","primary":"#d56b3e","accent":"#74bcc1","dust":"#b58b61"},"radius":{"sm":"2px","md":"6px","lg":"12px","pill":"999px"},"shadow":{"panel":"0 1px 0 rgba(255,255,255,.18) inset, 0 8px 18px rgba(0,0,0,.3)","stamp":"3px 3px 0 #17151a"},"blur":{},"font":{"sans":"Arial, Helvetica, sans-serif","display":"Georgia, serif","mono":"'Courier New', monospace"},"text":{"xs":".75rem","sm":".875rem","base":"1rem","lg":"1.125rem","xl":"1.375rem","2xl":"1.75rem","3xl":"2.25rem","4xl":"3rem","5xl":"4rem"},"space":{"1":"4px","2":"8px","3":"12px","4":"16px","6":"24px","8":"32px","12":"48px","16":"64px","24":"96px"},"ease":{"standard":"cubic-bezier(.2,.75,.3,1)"},"extra":{"dust-gradient":"linear-gradient(160deg, rgba(181,139,97,.28), transparent 52%)"}}},
+      "tokens": {
+        "color": {
+          "bg": "#17151a",
+          "surface": "#272129",
+          "surface-2": "#44363a",
+          "text": "#f5e5c8",
+          "text-muted": "#c6ae91",
+          "primary": "#d56b3e",
+          "accent": "#74bcc1",
+          "dust": "#b58b61"
+        },
+        "radius": {
+          "sm": "2px",
+          "md": "6px",
+          "lg": "12px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "panel": "0 1px 0 rgba(255,255,255,.18) inset, 0 8px 18px rgba(0,0,0,.3)",
+          "stamp": "3px 3px 0 #17151a"
+        },
+        "blur": {},
+        "font": {
+          "sans": "Arial, Helvetica, sans-serif",
+          "display": "Georgia, serif",
+          "mono": "'Courier New', monospace"
+        },
+        "text": {
+          "xs": ".75rem",
+          "sm": ".875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(.2,.75,.3,1)"
+        },
+        "extra": {
+          "dust-gradient": "linear-gradient(160deg, rgba(181,139,97,.28), transparent 52%)"
+        }
+      }
+    },
     {
       "slug": "fantasy-cartography",
       "name": "Fantasy Cartography",
-      "aliases": ["mapmaker fantasy", "illustrated map UI"],
+      "aliases": [
+        "mapmaker fantasy",
+        "illustrated map UI"
+      ],
       "category": "texture",
       "era": "contemporary",
       "origin": "Illustrated fantasy maps and tabletop-world guides that use parchment, contour lines, compass marks, and hand-inked terrain.",
-      "traits": ["Parchment with ink contours and terrain marks", "Serif place names and compass geometry", "Routes, legends, and coordinate-like interfaces"],
+      "traits": [
+        "Parchment with ink contours and terrain marks",
+        "Serif place names and compass geometry",
+        "Routes, legends, and coordinate-like interfaces"
+      ],
       "example": "Tabletop RPG campaign maps and illustrated fantasy atlases.",
-      "confuse_with": ["steampunk", "illuminated-manuscript", "blueprint"],
+      "confuse_with": [
+        "steampunk",
+        "illuminated-manuscript",
+        "blueprint"
+      ],
       "flagship": true,
-      "tokens": {"color":{"bg":"#e8d6ad","surface":"#f6e8c7","surface-2":"#d8c08c","text":"#382b1b","text-muted":"#755e3b","primary":"#3f693f","accent":"#a94832","ink":"#293e48"},"radius":{"sm":"0","md":"3px","lg":"8px","pill":"999px"},"shadow":{"paper":"0 1px 0 rgba(255,255,255,.5) inset, 0 8px 18px rgba(56,43,27,.18)","ink":"0 0 0 1px #382b1b"},"blur":{},"font":{"sans":"Georgia, serif","display":"Georgia, 'Times New Roman', serif","mono":"'Courier New', monospace"},"text":{"xs":".75rem","sm":".875rem","base":"1rem","lg":"1.125rem","xl":"1.375rem","2xl":"1.75rem","3xl":"2.25rem","4xl":"3rem","5xl":"4rem"},"space":{"1":"4px","2":"8px","3":"12px","4":"16px","6":"24px","8":"32px","12":"48px","16":"64px","24":"96px"},"ease":{"standard":"cubic-bezier(.2,.75,.3,1)"},"extra":{"contours":"repeating-radial-gradient(ellipse at 48% 56%, transparent 0 12px, rgba(41,62,72,.16) 13px 14px, transparent 15px 23px)"}}},
+      "tokens": {
+        "color": {
+          "bg": "#e8d6ad",
+          "surface": "#f6e8c7",
+          "surface-2": "#d8c08c",
+          "text": "#382b1b",
+          "text-muted": "#755e3b",
+          "primary": "#3f693f",
+          "accent": "#a94832",
+          "ink": "#293e48"
+        },
+        "radius": {
+          "sm": "0",
+          "md": "3px",
+          "lg": "8px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "paper": "0 1px 0 rgba(255,255,255,.5) inset, 0 8px 18px rgba(56,43,27,.18)",
+          "ink": "0 0 0 1px #382b1b"
+        },
+        "blur": {},
+        "font": {
+          "sans": "Georgia, serif",
+          "display": "Georgia, 'Times New Roman', serif",
+          "mono": "'Courier New', monospace"
+        },
+        "text": {
+          "xs": ".75rem",
+          "sm": ".875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(.2,.75,.3,1)"
+        },
+        "extra": {
+          "contours": "repeating-radial-gradient(ellipse at 48% 56%, transparent 0 12px, rgba(41,62,72,.16) 13px 14px, transparent 15px 23px)"
+        }
+      }
+    },
     {
       "slug": "cyber-sigilism",
       "name": "Cyber Sigilism",
-      "aliases": ["cybersigilism", "digital sigil"],
+      "aliases": [
+        "cybersigilism",
+        "digital sigil"
+      ],
       "category": "niche",
       "era": "2020s-present",
       "origin": "A contemporary digital subculture blending medieval-signature forms, cybernetic line work, distressed metal, and dark fashion graphics.",
-      "traits": ["Chrome ink on near-black grounds", "Spined, thorned linework and circular seals", "Tight ornamental density framed by generous dark space"],
+      "traits": [
+        "Chrome ink on near-black grounds",
+        "Spined, thorned linework and circular seals",
+        "Tight ornamental density framed by generous dark space"
+      ],
       "example": "Contemporary fashion graphics and music visual identities using chrome sigils and cybernetic ornament.",
-      "confuse_with": ["cybergoth", "goth", "chromecore"],
+      "confuse_with": [
+        "cybergoth",
+        "goth",
+        "chromecore"
+      ],
       "flagship": true,
-      "tokens": {"color":{"bg":"#0e0e12","surface":"#17171d","surface-2":"#282832","text":"#ececf2","text-muted":"#aaaab8","primary":"#d6d8e4","accent":"#b068ff","chrome":"#7d8495"},"radius":{"sm":"0","md":"2px","lg":"6px","pill":"999px"},"shadow":{"metal":"0 0 0 1px #7d8495, 0 12px 30px rgba(0,0,0,.45)","sigil":"0 0 22px rgba(176,104,255,.3)"},"blur":{},"font":{"sans":"Arial, Helvetica, sans-serif","display":"Georgia, serif","mono":"ui-monospace, monospace"},"text":{"xs":".75rem","sm":".875rem","base":"1rem","lg":"1.125rem","xl":"1.375rem","2xl":"1.75rem","3xl":"2.25rem","4xl":"3rem","5xl":"4rem"},"space":{"1":"4px","2":"8px","3":"12px","4":"16px","6":"24px","8":"32px","12":"48px","16":"64px","24":"96px"},"ease":{"standard":"cubic-bezier(.22,.61,.36,1)"},"extra":{"sigil-grid":"conic-gradient(from 45deg, transparent 0 24%, rgba(214,216,228,.22) 25% 26%, transparent 27% 49%, rgba(176,104,255,.28) 50% 51%, transparent 52% 74%, rgba(214,216,228,.22) 75% 76%, transparent 77%)"}}},
+      "tokens": {
+        "color": {
+          "bg": "#0e0e12",
+          "surface": "#17171d",
+          "surface-2": "#282832",
+          "text": "#ececf2",
+          "text-muted": "#aaaab8",
+          "primary": "#d6d8e4",
+          "accent": "#b068ff",
+          "chrome": "#7d8495"
+        },
+        "radius": {
+          "sm": "0",
+          "md": "2px",
+          "lg": "6px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "metal": "0 0 0 1px #7d8495, 0 12px 30px rgba(0,0,0,.45)",
+          "sigil": "0 0 22px rgba(176,104,255,.3)"
+        },
+        "blur": {},
+        "font": {
+          "sans": "Arial, Helvetica, sans-serif",
+          "display": "Georgia, serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": ".75rem",
+          "sm": ".875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(.22,.61,.36,1)"
+        },
+        "extra": {
+          "sigil-grid": "conic-gradient(from 45deg, transparent 0 24%, rgba(214,216,228,.22) 25% 26%, transparent 27% 49%, rgba(176,104,255,.28) 50% 51%, transparent 52% 74%, rgba(214,216,228,.22) 75% 76%, transparent 77%)"
+        }
+      }
+    },
     {
       "slug": "e-ink-editorial",
       "name": "E-Ink Editorial",
-      "aliases": ["e-ink UI", "paper display editorial"],
+      "aliases": [
+        "e-ink UI",
+        "paper display editorial"
+      ],
       "category": "flat-platform",
       "era": "2000s-present",
       "origin": "Reflective e-paper displays and newspaper design: a monochrome interface designed for durable reading, not luminous spectacle.",
-      "traits": ["Near-monochrome charcoal on warm e-paper", "Crisp hairlines, labels, and reading-first hierarchy", "No decorative shadows, transparency, or color-dependent meaning"],
+      "traits": [
+        "Near-monochrome charcoal on warm e-paper",
+        "Crisp hairlines, labels, and reading-first hierarchy",
+        "No decorative shadows, transparency, or color-dependent meaning"
+      ],
       "example": "E-reader interfaces, newsroom dashboards, and legible long-form editorial systems.",
-      "confuse_with": ["monochrome", "editorial-layout", "raw-html"],
+      "confuse_with": [
+        "monochrome",
+        "editorial-layout",
+        "raw-html"
+      ],
       "flagship": true,
-      "tokens": {"color":{"bg":"#e7e5dc","surface":"#f2f0e7","surface-2":"#d5d3ca","text":"#22221f","text-muted":"#62615b","primary":"#22221f","accent":"#59574f","inverted":"#f2f0e7"},"radius":{"sm":"0","md":"0","lg":"0","pill":"999px"},"shadow":{"line":"0 1px 0 #22221f","none":"none"},"blur":{},"font":{"sans":"Arial, Helvetica, sans-serif","display":"Georgia, serif","mono":"'Courier New', monospace"},"text":{"xs":".75rem","sm":".875rem","base":"1rem","lg":"1.125rem","xl":"1.375rem","2xl":"1.75rem","3xl":"2.25rem","4xl":"3rem","5xl":"4rem"},"space":{"1":"4px","2":"8px","3":"12px","4":"16px","6":"24px","8":"32px","12":"48px","16":"64px","24":"96px"},"ease":{"standard":"cubic-bezier(.2,.8,.2,1)"},"extra":{"dither":"repeating-linear-gradient(45deg, rgba(34,34,31,.045) 0 1px, transparent 1px 4px)"}}},
+      "tokens": {
+        "color": {
+          "bg": "#e7e5dc",
+          "surface": "#f2f0e7",
+          "surface-2": "#d5d3ca",
+          "text": "#22221f",
+          "text-muted": "#62615b",
+          "primary": "#22221f",
+          "accent": "#59574f",
+          "inverted": "#f2f0e7"
+        },
+        "radius": {
+          "sm": "0",
+          "md": "0",
+          "lg": "0",
+          "pill": "999px"
+        },
+        "shadow": {
+          "line": "0 1px 0 #22221f",
+          "none": "none"
+        },
+        "blur": {},
+        "font": {
+          "sans": "Arial, Helvetica, sans-serif",
+          "display": "Georgia, serif",
+          "mono": "'Courier New', monospace"
+        },
+        "text": {
+          "xs": ".75rem",
+          "sm": ".875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(.2,.8,.2,1)"
+        },
+        "extra": {
+          "dither": "repeating-linear-gradient(45deg, rgba(34,34,31,.045) 0 1px, transparent 1px 4px)"
+        }
+      }
+    },
     {
       "slug": "skeuomorphism",
       "name": "Skeuomorphism",
@@ -15512,6 +16182,2115 @@
         "extra": {
           "brushstroke-border": "3px solid #1a1a1a",
           "clash-gradient": "linear-gradient(105deg, #ff5e1a 0%, #d6146b 45%, #1c3fab 100%)"
+        }
+      }
+    },
+    {
+      "slug": "cubism",
+      "name": "Cubism",
+      "aliases": [
+        "synthetic cubism",
+        "papier collé",
+        "faceted design"
+      ],
+      "category": "historical",
+      "era": "1907–1920s",
+      "origin": "Paris, Pablo Picasso and Georges Braque, developing from analytic cubism's monochrome fracturing into synthetic cubism's collaged, multi-colored planes.",
+      "traits": [
+        "Fragmented, overlapping geometric planes viewed from multiple simultaneous perspectives",
+        "Muted earthy ground (ochre, umber, black) punctuated by bolder collage color (sienna, blue)",
+        "Thin black contour lines separating each plane, planes overlapping at odd angles"
+      ],
+      "example": "Picasso's Three Musicians and Still Life with Chair Caning; Braque's papier collé compositions.",
+      "confuse_with": [
+        "art-deco",
+        "constructivism",
+        "memphis-design"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#e8dcc3",
+          "surface": "#f2e9d8",
+          "surface-2": "#d9c9a3",
+          "text": "#1c1610",
+          "text-muted": "#5c4f3a",
+          "primary": "#b5451f",
+          "accent": "#2b4c6f",
+          "ochre": "#c68a2e",
+          "ink": "#16130f"
+        },
+        "radius": {
+          "sm": "0px",
+          "md": "2px",
+          "lg": "4px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "facet": "3px 3px 0 #16130f",
+          "collage": "0 6px 18px rgba(22,19,15,0.28)"
+        },
+        "blur": {
+          "none": "0px"
+        },
+        "font": {
+          "sans": "Arial, Helvetica Neue, sans-serif",
+          "display": "Georgia, Times New Roman, serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": ".75rem",
+          "sm": ".875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(.2,.8,.2,1)"
+        },
+        "extra": {
+          "facet-gradient": "linear-gradient(115deg, rgba(181,69,31,0.14) 0 32%, rgba(43,76,111,0.12) 32% 61%, rgba(198,138,46,0.16) 61% 100%)",
+          "collage-paper": "repeating-linear-gradient(4deg, rgba(22,19,15,0.04) 0 2px, transparent 2px 6px)"
+        }
+      }
+    },
+    {
+      "slug": "populuxe",
+      "name": "Populuxe",
+      "aliases": [
+        "atomic populuxe",
+        "jet-age consumer style",
+        "boomerang modern"
+      ],
+      "category": "historical",
+      "era": "1950s–early 1960s",
+      "origin": "Postwar American consumer design — the optimistic mass-market graphic language of appliance ads, diner menus, and car showrooms during the atomic-age boom (term coined by Thomas Hine).",
+      "traits": [
+        "Two-tone pastel blocking (turquoise/pink/coral/mint) on warm cream, trimmed in chrome silver",
+        "Atomic starburst and boomerang accent shapes used sparingly as optimistic punctuation",
+        "Bold italic wedge-shaped display type evoking tailfins and forward motion"
+      ],
+      "example": "1950s Frigidaire and Chevrolet print ads; Googie coffee-shop signage; boomerang-pattern Formica.",
+      "confuse_with": [
+        "googie",
+        "streamline-moderne",
+        "mid-century-modern"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#f4ede0",
+          "surface": "#fffaf3",
+          "surface-2": "#ffe3ec",
+          "text": "#2b2320",
+          "text-muted": "#6b5f56",
+          "primary": "#ff6f61",
+          "accent": "#1fb5a3",
+          "chrome": "#c8ccd0",
+          "gold": "#d4af37"
+        },
+        "radius": {
+          "sm": "4px",
+          "md": "10px",
+          "lg": "20px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "chrome": "0 0 0 1px #ffffff, 0 0 0 2px #c8ccd0, 0 8px 20px rgba(43,35,32,0.18)",
+          "starburst": "0 10px 24px rgba(255,111,97,0.25)"
+        },
+        "blur": {
+          "none": "0px"
+        },
+        "font": {
+          "sans": "Futura, Century Gothic, Trebuchet MS, sans-serif",
+          "display": "Futura, Century Gothic, sans-serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": ".75rem",
+          "sm": ".875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(.34,1.56,.64,1)"
+        },
+        "extra": {
+          "starburst": "conic-gradient(from 0deg, #ff6f61 0 6deg, transparent 6deg 30deg, #1fb5a3 30deg 36deg, transparent 36deg 60deg, #d4af37 60deg 66deg, transparent 66deg 90deg)",
+          "boomerang-sweep": "linear-gradient(100deg, #ffe3ec 0 38%, transparent 38% 62%, rgba(31,181,163,0.16) 62% 100%)"
+        }
+      }
+    },
+    {
+      "slug": "kintsugi",
+      "name": "Kintsugi",
+      "aliases": [
+        "golden joinery",
+        "kintsukuroi"
+      ],
+      "category": "historical",
+      "era": "15th century–present",
+      "origin": "Japanese art of repairing broken ceramics with gold-dusted lacquer (urushi), rooted in wabi-sabi philosophy — the break and its repair become part of the object's history.",
+      "traits": [
+        "Dark matte ceramic/glaze surfaces (charcoal, near-black) as the base material",
+        "Luminous gold seam lines marking every join, division, or repair — imperfection as a visible feature",
+        "Warm charcoal-and-gold palette only, with slightly irregular hand-drawn seam paths"
+      ],
+      "example": "Muromachi-period repaired tea bowls (chawan) in the Freer Gallery and Tokyo National Museum collections.",
+      "confuse_with": [
+        "zen-wabisabi",
+        "ukiyo-e",
+        "dark-academia"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#1c1a18",
+          "surface": "#262320",
+          "surface-2": "#322d28",
+          "text": "#f0e6d2",
+          "text-muted": "#b8ab94",
+          "primary": "#d4a53d",
+          "accent": "#8a6a3a",
+          "seam": "#f0c04d",
+          "lacquer": "#100e0c"
+        },
+        "radius": {
+          "sm": "3px",
+          "md": "10px",
+          "lg": "18px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "seam-glow": "0 0 10px rgba(240,192,77,0.45)",
+          "vessel": "0 10px 26px rgba(0,0,0,0.5)"
+        },
+        "blur": {
+          "soft": "6px"
+        },
+        "font": {
+          "sans": "Noto Serif JP, Shippori Mincho, Georgia, serif",
+          "display": "Shippori Mincho, Noto Serif JP, serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": ".75rem",
+          "sm": ".875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(.4,0,.2,1)"
+        },
+        "extra": {
+          "seam-gradient": "linear-gradient(90deg, transparent, #f0c04d 15%, #d4a53d 50%, #f0c04d 85%, transparent)",
+          "glaze-sheen": "radial-gradient(circle at 25% 0%, rgba(240,230,210,0.06), transparent 55%)"
+        }
+      }
+    },
+    {
+      "slug": "neoclassicism",
+      "name": "Neoclassicism",
+      "aliases": [
+        "neoclassical design",
+        "Greco-Roman revival"
+      ],
+      "category": "historical",
+      "era": "1760s–1830s",
+      "origin": "18th-century European revival of Greco-Roman art and architecture, prompted by the excavations of Pompeii and Herculaneum — a reaction against Baroque/Rococo excess.",
+      "traits": [
+        "Strict symmetric composition, centered layouts",
+        "Column/pediment motifs used as structural framing, not decoration",
+        "Cream/marble-white surfaces with muted gold and deep ink accents; serif type evoking carved stone"
+      ],
+      "example": "The Panthéon, Paris; Jacques-Louis David's history paintings; Wedgwood's Jasperware relief medallions.",
+      "confuse_with": [
+        "baroque-rococo",
+        "egyptian-ancient-revival",
+        "victorian"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#f2ede0",
+          "surface": "#faf7ef",
+          "surface-2": "#e3dbc7",
+          "text": "#1f2733",
+          "text-muted": "#5a5850",
+          "primary": "#8a6d3b",
+          "accent": "#2f3b52",
+          "marble-vein": "#c9c0a8",
+          "ink": "#14181f"
+        },
+        "radius": {
+          "sm": "0px",
+          "md": "2px",
+          "lg": "4px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "plinth": "0 1px 0 #ffffff inset, 0 10px 22px rgba(31,39,51,0.14)",
+          "relief": "0 1px 2px rgba(31,39,51,0.22)"
+        },
+        "blur": {
+          "none": "0px"
+        },
+        "font": {
+          "sans": "Trajan Pro, Cinzel, Georgia, serif",
+          "display": "Cinzel, Trajan Pro, serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": ".75rem",
+          "sm": ".875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(.4,0,.2,1)"
+        },
+        "extra": {
+          "pediment-cap": "linear-gradient(180deg, #e3dbc7 0 3px, transparent 3px)",
+          "fluted-divider": "repeating-linear-gradient(90deg, #c9c0a8 0 1px, transparent 1px 10px)"
+        }
+      }
+    },
+    {
+      "slug": "pre-raphaelite",
+      "name": "Pre-Raphaelite",
+      "aliases": [
+        "Pre-Raphaelite Brotherhood style",
+        "PRB aesthetic"
+      ],
+      "category": "historical",
+      "era": "1848–1880s",
+      "origin": "England, the Pre-Raphaelite Brotherhood (Rossetti, Millais, Holman Hunt, Burne-Jones) — a rejection of academic painting in favor of jewel-toned color, medieval-romantic subjects, and minute botanical detail.",
+      "traits": [
+        "Deep saturated jewel-tone palette (emerald, crimson, gold), built up like glazed paint",
+        "Dense, specific botanical motifs framing content, not repeating as flat pattern",
+        "Flowing organic linework (hair, vines, drapery) softening hard edges; medieval-romantic, painterly mood"
+      ],
+      "example": "Rossetti's Proserpine and Beata Beatrix; Millais's Ophelia; Burne-Jones's The Golden Stairs.",
+      "confuse_with": [
+        "art-nouveau",
+        "arts-and-crafts",
+        "victorian"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#1a0f14",
+          "surface": "#2a151c",
+          "surface-2": "#3d1f28",
+          "text": "#f3e6d8",
+          "text-muted": "#cbb8a8",
+          "primary": "#8c1f3f",
+          "accent": "#1f6b4a",
+          "gold": "#c9a227",
+          "ivory": "#fff6e8"
+        },
+        "radius": {
+          "sm": "2px",
+          "md": "8px",
+          "lg": "20px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "glaze": "0 1px 0 rgba(255,246,232,0.08) inset, 0 14px 34px rgba(0,0,0,0.5)",
+          "gilt": "0 0 0 1px #c9a227, 0 10px 26px rgba(140,31,63,0.3)"
+        },
+        "blur": {
+          "soft": "4px"
+        },
+        "font": {
+          "sans": "EB Garamond, Cormorant Garamond, serif",
+          "display": "Cormorant Garamond, EB Garamond, serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": ".75rem",
+          "sm": ".875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(.3,.6,.3,1)"
+        },
+        "extra": {
+          "gold-glaze": "radial-gradient(circle at 30% 0%, rgba(201,162,39,0.16), transparent 55%)",
+          "vine-border": "linear-gradient(180deg, #1f6b4a 0 8%, transparent 8% 92%, #1f6b4a 92% 100%)"
+        }
+      }
+    },
+    {
+      "slug": "byzantine-mosaic",
+      "name": "Byzantine Mosaic",
+      "aliases": [
+        "Byzantine art",
+        "gold-ground mosaic",
+        "tesserae mosaic"
+      ],
+      "category": "historical",
+      "era": "4th–15th century",
+      "origin": "Eastern Roman (Byzantine) Empire; sacred mosaic decoration of churches from Ravenna to Constantinople.",
+      "traits": [
+        "Gold-ground tesserae backgrounds with luminous, shimmering fields",
+        "Jewel-toned glass tile colors: deep sapphire, emerald, ruby",
+        "Rigid, frontal, hieratic figures with almond eyes",
+        "Geometric tessellated borders framing every panel"
+      ],
+      "example": "San Vitale mosaics, Ravenna; Hagia Sophia apse mosaics.",
+      "confuse_with": [
+        "persian-miniature",
+        "art-nouveau",
+        "maximalism"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#0d1b3d",
+          "surface": "#142a5c",
+          "surface-2": "#1c3a7a",
+          "text": "#f5e6b8",
+          "text-muted": "#c9b57a",
+          "primary": "#d4af37",
+          "accent": "#7a1f3d",
+          "emerald-tile": "#1f6b4a",
+          "gold-ground": "#caa036"
+        },
+        "radius": {
+          "sm": "2px",
+          "md": "4px",
+          "lg": "8px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "shadow-gold-glow": "0 0 20px rgba(212,175,55,0.40), 0 8px 20px rgba(0,0,0,0.45)",
+          "shadow-tile": "0 2px 0 rgba(0,0,0,0.35)"
+        },
+        "blur": {},
+        "font": {
+          "sans": "'Cormorant Garamond', 'EB Garamond', serif",
+          "display": "'Cinzel', 'Cormorant Garamond', serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": "0.75rem",
+          "sm": "0.875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(0.3, 0, 0.2, 1)"
+        },
+        "extra": {
+          "tesserae-gradient": "linear-gradient(135deg, #caa036 0%, #d4af37 20%, #b8860b 40%, #d4af37 60%, #caa036 80%, #b8860b 100%)",
+          "tile-grid": "repeating-linear-gradient(45deg, rgba(0,0,0,0.12) 0 2px, transparent 2px 8px)"
+        }
+      }
+    },
+    {
+      "slug": "chalkboard-lettering",
+      "name": "Chalkboard Lettering",
+      "aliases": [
+        "chalk art",
+        "cafe chalkboard style",
+        "hand-lettered chalk"
+      ],
+      "category": "historical",
+      "era": "20th century–present (modern chalk-art revival)",
+      "origin": "Café and market chalkboard signage, revived as a hand-lettering art form in the 2010s.",
+      "traits": [
+        "Matte near-black or slate backgrounds with textured chalk-dust strokes",
+        "Playful hand-drawn display lettering with varied stroke weight",
+        "Doodled flourishes, underlines, and borders framing text",
+        "Slightly uneven, hand-drawn edges on every shape"
+      ],
+      "example": "Dana Tanamachi chalk lettering; neighborhood café menu boards.",
+      "confuse_with": [
+        "folk-art-naive",
+        "grunge",
+        "punk-diy"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#1f2421",
+          "surface": "#262b27",
+          "surface-2": "#323830",
+          "text": "#f5f5f0",
+          "text-muted": "#b8bdb4",
+          "primary": "#f5f5f0",
+          "accent": "#f4a6c1",
+          "chalk-teal": "#8fd9c4",
+          "chalk-yellow": "#f5e08a"
+        },
+        "radius": {
+          "sm": "3px",
+          "md": "8px",
+          "lg": "16px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "shadow-chalk-dust": "0 2px 6px rgba(0,0,0,0.40)",
+          "shadow-chalk-glow": "0 0 8px rgba(245,245,240,0.18)"
+        },
+        "blur": {
+          "dust": "0.4px"
+        },
+        "font": {
+          "sans": "'Patrick Hand', 'Comic Neue', cursive",
+          "display": "'Caveat', 'Kalam', cursive",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": "0.75rem",
+          "sm": "0.875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(0.34, 1.2, 0.64, 1)"
+        },
+        "extra": {
+          "chalk-texture": "radial-gradient(circle at 20% 30%, rgba(255,255,255,0.03) 0 1px, transparent 1px), radial-gradient(circle at 70% 60%, rgba(255,255,255,0.025) 0 1px, transparent 1px)",
+          "wobble": "rotate(-0.4deg)"
+        }
+      }
+    },
+    {
+      "slug": "daguerreotype",
+      "name": "Daguerreotype",
+      "aliases": [
+        "daguerrean portrait style",
+        "early photographic plate",
+        "tintype-adjacent"
+      ],
+      "category": "historical",
+      "era": "1839–1860s",
+      "origin": "Earliest commercially viable photographic process, invented by Louis Daguerre; formal studio portraiture in silver-plated copper.",
+      "traits": [
+        "Silvery monochrome tonal range with warm sepia-silver undertone",
+        "Soft vignette falloff darkening toward the edges",
+        "Oval or gilt-edge framing motifs around portraits and cards",
+        "Quiet, formal stillness — no grain, scratches, or VHS/CRT artifacts"
+      ],
+      "example": "Southworth & Hawes studio portraits; early 1840s American daguerreotype cases.",
+      "confuse_with": [
+        "vhs-glitch",
+        "vintage-print",
+        "grunge"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#d9d2c4",
+          "surface": "#eae5da",
+          "surface-2": "#c9c0ac",
+          "text": "#2b2621",
+          "text-muted": "#5c5347",
+          "primary": "#4a4238",
+          "accent": "#8a6d3a",
+          "silver": "#b8b2a0",
+          "sepia": "#6b5a3f"
+        },
+        "radius": {
+          "sm": "4px",
+          "md": "10px",
+          "lg": "40px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "shadow-vignette": "inset 0 0 60px rgba(20,16,10,0.45)",
+          "shadow-plate": "0 6px 20px rgba(20,16,10,0.30)"
+        },
+        "blur": {
+          "soft-focus": "6px"
+        },
+        "font": {
+          "sans": "'Cormorant', 'EB Garamond', serif",
+          "display": "'Playfair Display', 'Cormorant', serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": "0.75rem",
+          "sm": "0.875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(0.4, 0.0, 0.2, 1)"
+        },
+        "extra": {
+          "vignette-gradient": "radial-gradient(ellipse at center, transparent 40%, rgba(20,16,10,0.55) 100%)",
+          "gilt-edge": "0 0 0 3px #8a6d3a, 0 0 0 5px #d9d2c4"
+        }
+      }
+    },
+    {
+      "slug": "folk-art-naive",
+      "name": "Folk Art / Naive Art",
+      "aliases": [
+        "naive art",
+        "outsider folk painting",
+        "self-taught art"
+      ],
+      "category": "historical",
+      "era": "18th–20th century",
+      "origin": "Self-taught, untrained visual traditions worldwide — rural painters, sign-makers, and craftspeople outside academic art institutions.",
+      "traits": [
+        "Flattened perspective with no attempt at photographic realism",
+        "Bold, saturated flat color fields",
+        "Decorative repeating motifs: flowers, animals, everyday scenes",
+        "Thick, confident hand-drawn outlines and warm handmade charm"
+      ],
+      "example": "Grandma Moses farm scenes; Henri Rousseau jungle paintings; Pennsylvania Dutch hex signs.",
+      "confuse_with": [
+        "chalkboard-lettering",
+        "memphis-design",
+        "psychedelic-art"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#fbf1de",
+          "surface": "#fff8ec",
+          "surface-2": "#f3e2bf",
+          "text": "#3a2317",
+          "text-muted": "#6b4a35",
+          "primary": "#d63b2f",
+          "accent": "#2f7a63",
+          "mustard": "#e0a629",
+          "outline-ink": "#2b1a10"
+        },
+        "radius": {
+          "sm": "6px",
+          "md": "14px",
+          "lg": "24px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "shadow-outline": "0 3px 0 #2b1a10",
+          "shadow-outline-sm": "0 2px 0 #2b1a10"
+        },
+        "blur": {},
+        "font": {
+          "sans": "'Fredoka', 'Baloo 2', system-ui, sans-serif",
+          "display": "'Baloo 2', 'Fredoka', sans-serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": "0.75rem",
+          "sm": "0.875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(0.34, 1.56, 0.64, 1)"
+        },
+        "extra": {
+          "motif-border": "repeating-linear-gradient(45deg, #d63b2f 0 6px, #e0a629 6px 12px, #2f7a63 12px 18px)",
+          "outline-stroke": "3px solid #2b1a10"
+        }
+      }
+    },
+    {
+      "slug": "persian-miniature",
+      "name": "Persian Miniature",
+      "aliases": [
+        "Persianate manuscript painting",
+        "Timurid/Safavid miniature",
+        "Islamic manuscript illustration"
+      ],
+      "category": "historical",
+      "era": "13th–17th century",
+      "origin": "Persianate manuscript painting tradition across Timurid, Safavid, and Mughal courts.",
+      "traits": [
+        "Dense, intricate detail across flattened, multi-perspective compositions",
+        "Jewel-toned mineral pigments: lapis blue, vermillion, gold leaf",
+        "Ornamental floral (islimi) borders framing every panel",
+        "Fine, precise linework and delicate figure rendering"
+      ],
+      "example": "Shahnameh manuscript illustrations; Behzad's court scenes.",
+      "confuse_with": [
+        "byzantine-mosaic",
+        "art-nouveau",
+        "maximalism"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#f6ecd2",
+          "surface": "#fbf5e4",
+          "surface-2": "#ecdcb0",
+          "text": "#2a1a3d",
+          "text-muted": "#5c4a70",
+          "primary": "#1c398e",
+          "accent": "#a61b29",
+          "gold-leaf": "#c9972c",
+          "turquoise": "#2f7d6b"
+        },
+        "radius": {
+          "sm": "4px",
+          "md": "10px",
+          "lg": "20px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "shadow-gilt-frame": "0 0 0 3px #c9972c, 0 4px 14px rgba(42,26,61,0.25)",
+          "shadow-panel": "0 2px 10px rgba(42,26,61,0.18)"
+        },
+        "blur": {},
+        "font": {
+          "sans": "'Cormorant Garamond', 'Scheherazade New', serif",
+          "display": "'Scheherazade New', 'Cormorant Garamond', serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": "0.75rem",
+          "sm": "0.875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(0.4, 0.0, 0.2, 1)"
+        },
+        "extra": {
+          "islimi-border": "repeating-linear-gradient(90deg, #c9972c 0 3px, transparent 3px 14px)",
+          "lapis-vermillion-wash": "linear-gradient(135deg, rgba(28,57,142,0.08), rgba(166,27,41,0.08))"
+        }
+      }
+    },
+    {
+      "slug": "woodcut-linocut",
+      "name": "Woodcut / Linocut",
+      "aliases": [
+        "relief print",
+        "block print",
+        "linocut",
+        "woodblock (Western)"
+      ],
+      "category": "texture",
+      "era": "15th century-present",
+      "origin": "Relief printmaking practiced across Europe and the Americas: an image is carved into wood or linoleum, inked, and pressed onto paper by hand or press.",
+      "traits": [
+        "Bold, thick, hand-carved black outlines on every shape",
+        "Visible gouge/cut-stroke texture filling color areas instead of flat fills",
+        "High-contrast, limited palette: black/cream plus at most one spot color"
+      ],
+      "example": "Albrecht Dürer's woodcut prints; WPA-era American relief posters; contemporary linocut protest-poster illustration.",
+      "confuse_with": [
+        "ukiyo-e",
+        "risograph",
+        "papercut"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#f2e8d3",
+          "surface": "#f8f1e0",
+          "surface-2": "#e9dcbc",
+          "text": "#1c1712",
+          "text-muted": "#5a4a35",
+          "primary": "#1c1712",
+          "accent": "#a4271f",
+          "cream": "#f2e8d3",
+          "carve-line": "#241d16"
+        },
+        "radius": {
+          "sm": "0px",
+          "md": "2px",
+          "lg": "4px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "print": "6px 6px 0 rgba(28,23,18,0.9)",
+          "print-sm": "3px 3px 0 rgba(28,23,18,0.9)"
+        },
+        "blur": {
+          "none": "0px"
+        },
+        "font": {
+          "sans": "'Space Grotesk', 'Helvetica Neue', system-ui, sans-serif",
+          "display": "'Bebas Neue', 'Anton', 'Arial Black', sans-serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": "0.75rem",
+          "sm": "0.875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(0.2, 0.8, 0.2, 1)"
+        },
+        "extra": {
+          "gouge-texture": "repeating-linear-gradient(35deg, rgba(28,23,18,0.10) 0px, rgba(28,23,18,0.10) 2px, transparent 2px, transparent 7px)",
+          "ink-border": "3px solid #1c1712"
+        }
+      }
+    },
+    {
+      "slug": "batik",
+      "name": "Batik",
+      "aliases": [
+        "wax-resist dyeing",
+        "tulis",
+        "cap batik"
+      ],
+      "category": "texture",
+      "era": "6th century-present",
+      "origin": "Wax-resist textile dyeing practiced across Indonesia (especially Java), Malaysia, and West Africa, in which molten wax is applied to cloth before dyeing to resist color and then boiled away.",
+      "traits": [
+        "Intricate repeating organic/geometric pattern (florals, parang, kawung motifs)",
+        "Fine crackle/veining lines from wax-resist cracking during dyeing",
+        "Warm indigo/rust/ochre dye palette on a natural cloth ground"
+      ],
+      "example": "Javanese tulis (hand-drawn) batik sarongs; Yogyakarta and Solo court batik patterns; West African wax-print cloth.",
+      "confuse_with": [
+        "textile-knit-embroidery",
+        "terrazzo",
+        "marble"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#f3e6cd",
+          "surface": "#faf1de",
+          "surface-2": "#e7d3ab",
+          "text": "#2b1c12",
+          "text-muted": "#6b5335",
+          "primary": "#2c4a6e",
+          "accent": "#b5501f",
+          "ochre": "#c68a2e",
+          "indigo-deep": "#1c3350"
+        },
+        "radius": {
+          "sm": "6px",
+          "md": "14px",
+          "lg": "26px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "cloth": "0 10px 26px rgba(43,28,18,0.18)",
+          "cloth-sm": "0 4px 12px rgba(43,28,18,0.14)"
+        },
+        "blur": {
+          "none": "0px"
+        },
+        "font": {
+          "sans": "'Cormorant Garamond', 'Marcellus', system-ui, serif",
+          "display": "'Marcellus', 'Cormorant Garamond', serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": "0.75rem",
+          "sm": "0.875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(0.33, 0.0, 0.2, 1)"
+        },
+        "extra": {
+          "crackle-veins": "repeating-conic-gradient(from 20deg at 30% 40%, rgba(43,28,18,0.05) 0deg 4deg, transparent 4deg 26deg)",
+          "motif-border": "repeating-linear-gradient(90deg, #2c4a6e 0 6px, #c68a2e 6px 8px, transparent 8px 22px)"
+        }
+      }
+    },
+    {
+      "slug": "talavera",
+      "name": "Talavera",
+      "aliases": [
+        "Talavera poblana",
+        "Mexican majolica",
+        "tin-glazed ceramic"
+      ],
+      "category": "niche",
+      "era": "16th century-present",
+      "origin": "Hand-painted, tin-glazed (majolica-style) ceramic tradition centered in Puebla, Mexico, blending Spanish-Moorish ceramic technique with Indigenous Mexican craft under a protected Denominación de Origen.",
+      "traits": [
+        "Bold cobalt blue and white base with vivid multicolor floral/geometric motifs",
+        "Glossy, glazed-tile surface sheen",
+        "Thick, confident hand-painted outlines and cheerful maximalist ornament edge-to-edge"
+      ],
+      "example": "Puebla's Talavera-tiled church façades and courtyards; Uriarte Talavera workshop pieces; hand-painted Talavera tableware.",
+      "confuse_with": [
+        "terrazzo",
+        "maximalism",
+        "folk-art"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#f5f2ea",
+          "surface": "#ffffff",
+          "surface-2": "#e7edf2",
+          "text": "#0b2f52",
+          "text-muted": "#3d5a75",
+          "primary": "#0b2f52",
+          "accent": "#d94f2b",
+          "yellow": "#f2b705",
+          "green": "#3f7d4c"
+        },
+        "radius": {
+          "sm": "8px",
+          "md": "16px",
+          "lg": "28px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "glaze": "0 12px 28px rgba(11,47,82,0.16), inset 0 1px 0 rgba(255,255,255,0.6)",
+          "glaze-sm": "0 4px 12px rgba(11,47,82,0.14)"
+        },
+        "blur": {
+          "none": "0px"
+        },
+        "font": {
+          "sans": "'Fraunces', 'Playfair Display', system-ui, serif",
+          "display": "'Playfair Display', 'Fraunces', serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": "0.75rem",
+          "sm": "0.875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(0.34, 1.2, 0.4, 1)"
+        },
+        "extra": {
+          "glaze-sheen": "linear-gradient(135deg, rgba(255,255,255,0.55) 0%, transparent 35%)",
+          "tile-border": "repeating-linear-gradient(90deg, #0b2f52 0 4px, #f2b705 4px 8px, #d94f2b 8px 12px, #3f7d4c 12px 16px)"
+        }
+      }
+    },
+    {
+      "slug": "nautical-maritime",
+      "name": "Nautical / Maritime",
+      "aliases": [
+        "yacht club style",
+        "sailing aesthetic",
+        "naval design"
+      ],
+      "category": "niche",
+      "era": "1850s-present",
+      "origin": "Visual language of sailing and coastal life: naval uniform stripes, signal-flag systems, rope craft, and brass ship fittings, later adopted by New England yacht clubs and coastal resort branding.",
+      "traits": [
+        "Navy and white stripe fields as the primary pattern language",
+        "Rope-texture borders and brass/rope-tan accent color",
+        "Anchor and signal-flag iconography with crisp deck-of-a-ship precision"
+      ],
+      "example": "International maritime signal flags; brass ship instruments and portholes; New England yacht club burgees and uniforms.",
+      "confuse_with": [
+        "tiki-tropical",
+        "americana-diner",
+        "old-west-saloon"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#f4f6f8",
+          "surface": "#ffffff",
+          "surface-2": "#e4e9ee",
+          "text": "#0b1f38",
+          "text-muted": "#51667e",
+          "primary": "#0b1f38",
+          "accent": "#b3391f",
+          "brass": "#b8873a",
+          "rope-tan": "#d9c49a"
+        },
+        "radius": {
+          "sm": "2px",
+          "md": "6px",
+          "lg": "12px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "deck": "0 8px 20px rgba(11,31,56,0.14)",
+          "deck-sm": "0 3px 10px rgba(11,31,56,0.12)"
+        },
+        "blur": {
+          "none": "0px"
+        },
+        "font": {
+          "sans": "'Inter', 'Helvetica Neue', system-ui, sans-serif",
+          "display": "'Oswald', 'Helvetica Neue', sans-serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": "0.75rem",
+          "sm": "0.875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(0.2, 0, 0.1, 1)"
+        },
+        "extra": {
+          "stripe-field": "repeating-linear-gradient(90deg, #0b1f38 0 14px, #ffffff 14px 28px)",
+          "rope-border": "repeating-linear-gradient(135deg, #b8873a 0 3px, #d9c49a 3px 6px)"
+        }
+      }
+    },
+    {
+      "slug": "old-west-saloon",
+      "name": "Old West / Saloon",
+      "aliases": [
+        "wanted poster style",
+        "wild west",
+        "frontier design"
+      ],
+      "category": "niche",
+      "era": "1860s-1900s",
+      "origin": "The American frontier's own visual output — wanted posters, saloon signage, trading-post notices — produced with wood type and weathered by sun and handling.",
+      "traits": [
+        "Distressed wood-grain and aged-paper textures on every surface",
+        "Deep burnt-sienna and dusty-gold palette",
+        "Tall condensed wood-type display lettering, star-badge and rope-border motifs"
+      ],
+      "example": "19th-century wanted posters; hand-lettered saloon signage; frontier trading-post notices printed with wood type.",
+      "confuse_with": [
+        "americana-diner",
+        "woodcut-linocut",
+        "nautical-maritime"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#e8d9b8",
+          "surface": "#f0e4c8",
+          "surface-2": "#d8c397",
+          "text": "#2c1608",
+          "text-muted": "#6b4a28",
+          "primary": "#7a2e17",
+          "accent": "#c99a3b",
+          "sienna": "#8a3d1f",
+          "star": "#3a3226"
+        },
+        "radius": {
+          "sm": "2px",
+          "md": "4px",
+          "lg": "8px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "weathered": "0 8px 20px rgba(44,22,8,0.28)",
+          "weathered-sm": "0 3px 10px rgba(44,22,8,0.24)"
+        },
+        "blur": {
+          "none": "0px"
+        },
+        "font": {
+          "sans": "'Roboto Slab', 'Georgia', serif",
+          "display": "'Rye', 'Ultra', 'Impact', 'Arial Black', serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": "0.75rem",
+          "sm": "0.875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(0.3, 0, 0.2, 1)"
+        },
+        "extra": {
+          "paper-grain": "repeating-radial-gradient(circle at 25% 30%, rgba(44,22,8,0.06) 0px, transparent 3px, transparent 9px), repeating-linear-gradient(4deg, rgba(44,22,8,0.04) 0 1px, transparent 1px 6px)",
+          "rope-frame": "repeating-linear-gradient(135deg, #7a2e17 0 3px, #c99a3b 3px 6px)"
+        }
+      }
+    },
+    {
+      "slug": "circus-carnival",
+      "name": "Circus / Carnival Poster",
+      "aliases": [
+        "circus poster",
+        "carnival midway",
+        "big top lettering",
+        "showman advertising"
+      ],
+      "category": "niche",
+      "era": "1870s–1950s (revival ongoing)",
+      "origin": "Vintage traveling-circus and carnival midway advertising posters and handbills, especially American circus lithography of the Strobridge / Barnum & Bailey era.",
+      "traits": [
+        "Bold red/gold/cream striped and starburst backgrounds",
+        "Tall theatrical condensed display lettering (bill/showman type)",
+        "Ornate double-line scrolled borders",
+        "High-energy showman excitement — 'step right up' urgency"
+      ],
+      "example": "Barnum & Bailey circus posters; Strobridge Lithographing Co. bills; state-fair midway signage.",
+      "confuse_with": [
+        "wpa-poster",
+        "americana-diner",
+        "victorian"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#f2e6c9",
+          "surface": "#fdf8ec",
+          "surface-2": "#e8d6a8",
+          "text": "#241812",
+          "text-muted": "#5c4429",
+          "primary": "#c81d25",
+          "accent": "#d4a017",
+          "navy": "#1c2a52",
+          "cream": "#f2e6c9"
+        },
+        "radius": {
+          "sm": "2px",
+          "md": "6px",
+          "lg": "14px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "poster": "0 6px 0 #1c2a52, 0 10px 18px rgba(28,19,10,0.35)",
+          "poster-sm": "0 3px 0 #1c2a52, 0 4px 10px rgba(28,19,10,0.3)"
+        },
+        "blur": {},
+        "font": {
+          "sans": "'Josefin Sans', 'Oswald', system-ui, sans-serif",
+          "display": "'Bebas Neue', 'Oswald', 'Arial Narrow', sans-serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": "0.75rem",
+          "sm": "0.875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(0.34, 1.56, 0.64, 1)"
+        },
+        "extra": {
+          "stripe-pattern": "repeating-linear-gradient(135deg, #c81d25 0 22px, #f2e6c9 22px 44px)",
+          "starburst-gradient": "radial-gradient(circle at 50% 0%, rgba(212,160,23,0.35), transparent 55%)",
+          "scroll-border": "3px double #1c2a52"
+        }
+      }
+    },
+    {
+      "slug": "pulp-magazine",
+      "name": "Pulp Magazine Cover Art",
+      "aliases": [
+        "pulp fiction cover art",
+        "pulp illustration",
+        "lurid pulp painting",
+        "newsstand pulp"
+      ],
+      "category": "niche",
+      "era": "1930s–1950s (revival ongoing)",
+      "origin": "Cheap American pulp-fiction magazine cover illustration — mass-market newsstand paperbacks and digests printed on cheap wood-pulp paper, sold to move copies fast.",
+      "traits": [
+        "Dramatic, high-contrast painted single-image illustration (not sequential panels)",
+        "Saturated primary colors against heavy black shadow",
+        "Bold slab/condensed masthead display type",
+        "Lurid, melodramatic newsstand energy"
+      ],
+      "example": "'Weird Tales', 'Amazing Stories', 'Black Mask' cover paintings; Norman Saunders and Margaret Brundage newsstand cover art.",
+      "confuse_with": [
+        "comic",
+        "film-noir",
+        "halftone"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#1a1210",
+          "surface": "#241a17",
+          "surface-2": "#33231e",
+          "text": "#f5e6d3",
+          "text-muted": "#c9ad8f",
+          "primary": "#d4361f",
+          "accent": "#f2b705",
+          "pulp-blue": "#1c4f8c",
+          "shadow-ink": "#0c0806"
+        },
+        "radius": {
+          "sm": "2px",
+          "md": "4px",
+          "lg": "10px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "lurid": "6px 6px 0 #0c0806",
+          "lurid-sm": "3px 3px 0 #0c0806"
+        },
+        "blur": {},
+        "font": {
+          "sans": "'PT Sans', 'Helvetica Neue', system-ui, sans-serif",
+          "display": "'Anton', 'Oswald', 'Arial Black', sans-serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": "0.75rem",
+          "sm": "0.875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(0.5, 0, 0.15, 1)"
+        },
+        "extra": {
+          "painted-vignette": "radial-gradient(120% 90% at 50% 20%, rgba(212,54,31,0.22), transparent 60%), radial-gradient(140% 100% at 50% 100%, rgba(0,0,0,0.55), transparent 55%)",
+          "masthead-shadow": "4px 4px 0 #0c0806, 8px 8px 0 rgba(0,0,0,0.25)",
+          "bg-image": "linear-gradient(180deg, #241a17 0%, #1a1210 60%, #0c0806 100%)"
+        }
+      }
+    },
+    {
+      "slug": "lowbrow-pop-surrealism",
+      "name": "Lowbrow / Pop Surrealism",
+      "aliases": [
+        "pop surrealism",
+        "lowbrow art",
+        "kustom-kulture illustration",
+        "cartoon surrealism"
+      ],
+      "category": "niche",
+      "era": "Late 20th century–present",
+      "origin": "Late-20th-century Southern California gallery art movement (the Robert Williams / Mark Ryden circle) fusing hot-rod kustom-kulture linework, underground comix, and cartoon-surrealist illustration into fine-art gallery painting.",
+      "traits": [
+        "Hyper-detailed cartoon-surrealist illustration with glossy airbrushed rendering",
+        "Playful-but-unsettling juxtapositions (cute rendering, uncanny subject)",
+        "Candy-bright palette against a dark or muted ground",
+        "Kustom-kulture/hot-rod-adjacent thick black linework (keyline)"
+      ],
+      "example": "Robert Williams' 'Juxtapoz'-era hot-rod paintings; Mark Ryden's candy-bright porcelain-doll surrealism.",
+      "confuse_with": [
+        "pop-art",
+        "psychedelic",
+        "dreamcore"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#17151f",
+          "surface": "#201c2c",
+          "surface-2": "#2c2740",
+          "text": "#f4eefc",
+          "text-muted": "#b8aed0",
+          "primary": "#ff5fa2",
+          "accent": "#4fd8e0",
+          "gold": "#ffcc33",
+          "lineweight": "#0e0c14"
+        },
+        "radius": {
+          "sm": "6px",
+          "md": "16px",
+          "lg": "32px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "glossy": "0 10px 30px rgba(255,95,162,0.25), 0 2px 0 #0e0c14",
+          "glossy-sm": "0 4px 14px rgba(79,216,224,0.25), 0 1px 0 #0e0c14"
+        },
+        "blur": {},
+        "font": {
+          "sans": "'Baloo 2', 'Nunito', system-ui, sans-serif",
+          "display": "'Bungee', 'Baloo 2', 'Arial Rounded MT Bold', sans-serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": "0.75rem",
+          "sm": "0.875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(0.34, 1.4, 0.3, 1)"
+        },
+        "extra": {
+          "candy-sheen": "radial-gradient(60% 45% at 30% 20%, rgba(255,255,255,0.35), transparent 60%)",
+          "keyline-outline": "0 0 0 3px #0e0c14",
+          "bg-image": "radial-gradient(120% 90% at 80% -10%, #2c2740 0%, #17151f 55%, #0e0c14 100%)"
+        }
+      }
+    },
+    {
+      "slug": "street-art-graffiti",
+      "name": "Street Art / Graffiti",
+      "aliases": [
+        "graffiti art",
+        "wildstyle lettering",
+        "spray-can art",
+        "writer culture"
+      ],
+      "category": "niche",
+      "era": "1970s–present",
+      "origin": "Spray-can wall art and wildstyle lettering culture, born on New York City subway cars and handball courts in the 1970s, spreading into a global writer culture of tags, throw-ups, and burners.",
+      "traits": [
+        "Bold interlocking outlined 'bubble' or 'wildstyle' letterforms",
+        "Drip and spray-can grain texture",
+        "High-contrast fill colors with hard black keyline outlines",
+        "Energetic, tagging-inspired composition on a concrete-grey ground"
+      ],
+      "example": "NYC subway car pieces of the 1970s–80s; contemporary legal wall 'burners' and yard productions.",
+      "confuse_with": [
+        "punk-zine",
+        "grunge",
+        "comic"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#2b2b2b",
+          "surface": "#383838",
+          "surface-2": "#454545",
+          "text": "#f5f5f0",
+          "text-muted": "#b8b8b0",
+          "primary": "#ff3b3b",
+          "accent": "#ffd400",
+          "cyan": "#26c6da",
+          "keyline": "#0a0a0a"
+        },
+        "radius": {
+          "sm": "2px",
+          "md": "8px",
+          "lg": "18px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "spray": "0 0 0 4px #0a0a0a, 0 10px 24px rgba(0,0,0,0.45)",
+          "drip": "0 8px 0 -2px rgba(255,59,59,0.35), 0 12px 4px -4px rgba(0,0,0,0.4)"
+        },
+        "blur": {},
+        "font": {
+          "sans": "'Archivo Black', 'Helvetica Neue', system-ui, sans-serif",
+          "display": "'Titan One', 'Archivo Black', 'Impact', sans-serif",
+          "mono": "ui-monospace, monospace"
+        },
+        "text": {
+          "xs": "0.75rem",
+          "sm": "0.875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(0.3, 0.9, 0.4, 1.2)"
+        },
+        "extra": {
+          "spray-texture": "radial-gradient(circle at 20% 30%, rgba(255,255,255,0.05) 0, transparent 3%), radial-gradient(circle at 70% 60%, rgba(255,255,255,0.04) 0, transparent 4%), radial-gradient(circle at 40% 80%, rgba(255,255,255,0.04) 0, transparent 3%)",
+          "wildstyle-outline": "0 0 0 3px #0a0a0a, 0 0 0 5px #ffd400",
+          "bg-image": "linear-gradient(165deg, #383838 0%, #2b2b2b 55%, #1f1f1f 100%)"
+        }
+      }
+    },
+    {
+      "slug": "teslapunk",
+      "name": "Teslapunk",
+      "aliases": [
+        "electropunk",
+        "wireless-age retrofuturism",
+        "arc-light futurism"
+      ],
+      "category": "retrofuturism",
+      "era": "1890s–1920s (imagined future, revival ongoing)",
+      "origin": "Retrofuturist genre built around Nikola Tesla-era electrical imagining — the turn-of-the-century dream of a 'wireless electrical future' powered by high-voltage coils, arc lightning, and wireless power transmission (Wardenclyffe Tower, the Tesla coil).",
+      "traits": [
+        "Crackling blue-white arc-lightning motifs",
+        "Polished copper and brass coil detailing",
+        "Deep midnight-blue backgrounds",
+        "Glowing filament/vacuum-tube light sources; wireless-electrical-future optimism"
+      ],
+      "example": "Tesla's Colorado Springs and Wardenclyffe experiments; period illustrations of induction coils and arc-lightning demonstrations.",
+      "confuse_with": [
+        "atompunk",
+        "dieselpunk",
+        "clockpunk"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#060b1a",
+          "surface": "#0d1830",
+          "surface-2": "#142544",
+          "text": "#eaf4ff",
+          "text-muted": "#9fb8d9",
+          "primary": "#4fd8ff",
+          "accent": "#d98a3d",
+          "brass": "#c9a24b",
+          "copper": "#a8622f"
+        },
+        "radius": {
+          "sm": "3px",
+          "md": "10px",
+          "lg": "22px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "arc": "0 0 22px rgba(79,216,255,0.45), 0 8px 22px rgba(0,0,0,0.5)",
+          "brass": "0 4px 12px rgba(201,162,75,0.25), inset 0 1px 0 rgba(255,255,255,0.15)"
+        },
+        "blur": {
+          "arc": "12px"
+        },
+        "font": {
+          "sans": "'Cormorant', 'EB Garamond', system-ui, serif",
+          "display": "'Cinzel', 'Cormorant', serif",
+          "mono": "'JetBrains Mono', ui-monospace, monospace"
+        },
+        "text": {
+          "xs": "0.75rem",
+          "sm": "0.875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "4rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(0.2, 0.8, 0.3, 1)"
+        },
+        "extra": {
+          "arc-gradient": "radial-gradient(circle at 50% 0%, rgba(79,216,255,0.35), transparent 55%)",
+          "brass-trim": "linear-gradient(180deg, #e7c47a 0%, #c9a24b 45%, #8a6a2c 100%)",
+          "bg-image": "radial-gradient(140% 100% at 50% -10%, #142544 0%, #060b1a 60%, #030612 100%)"
+        }
+      }
+    },
+    {
+      "slug": "android-holo",
+      "name": "Android Holo",
+      "aliases": [
+        "Holo",
+        "Honeycomb UI",
+        "Ice Cream Sandwich UI"
+      ],
+      "category": "flat-platform",
+      "era": "2011–2014",
+      "origin": "Google's Android 3.0 Honeycomb (2011); carried through Ice Cream Sandwich and Jelly Bean until Material Design replaced it in 2014.",
+      "traits": [
+        "Near-black backgrounds, minimal flat chrome",
+        "Single glowing cyan/holo-blue accent for all interactive highlights",
+        "Thin geometric condensed sans type, often uppercase labels",
+        "Glow (not shadow) substitutes for elevation"
+      ],
+      "example": "Android 3.0-4.4 stock UI; Google Now on Jelly Bean; Holo Light/Dark system themes.",
+      "confuse_with": [
+        "material-design",
+        "material-design-3"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#000000",
+          "surface": "#0c0f10",
+          "surface-2": "#171b1c",
+          "text": "#e8f7fa",
+          "text-muted": "#8a9a9d",
+          "primary": "#33b5e5",
+          "primary-bright": "#8fdce8",
+          "divider": "#2a2f30",
+          "danger": "#ff4444"
+        },
+        "radius": {
+          "sm": "0px",
+          "md": "2px",
+          "lg": "2px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "glow": "0 0 8px rgba(51,181,229,0.55), 0 0 1px rgba(51,181,229,0.9)",
+          "glow-strong": "0 0 16px rgba(51,181,229,0.75), 0 0 2px rgba(143,220,232,0.9)"
+        },
+        "blur": {},
+        "font": {
+          "sans": "'Roboto Condensed', 'Droid Sans', 'Helvetica Neue', Arial, sans-serif",
+          "display": "'Roboto Condensed', 'Droid Sans', sans-serif",
+          "mono": "'Droid Sans Mono', ui-monospace, monospace"
+        },
+        "text": {
+          "xs": "0.6875rem",
+          "sm": "0.8125rem",
+          "base": "0.9375rem",
+          "lg": "1.0625rem",
+          "xl": "1.25rem",
+          "2xl": "1.5rem",
+          "3xl": "2rem",
+          "4xl": "2.75rem",
+          "5xl": "3.5rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "linear"
+        },
+        "extra": {
+          "holo-underline": "linear-gradient(90deg, transparent, #33b5e5, transparent)",
+          "bg-image": "none"
+        }
+      }
+    },
+    {
+      "slug": "amiga-workbench",
+      "name": "Amiga Workbench",
+      "aliases": [
+        "Workbench UI",
+        "AmigaOS desktop",
+        "Topaz UI"
+      ],
+      "category": "niche",
+      "era": "1985–1990s",
+      "origin": "Commodore's AmigaOS desktop environment, shipped with the Amiga 1000 in 1985, through the A500/A1200 era into the mid-1990s.",
+      "traits": [
+        "Chunky low-res pixel icons and blocky bitmap system font (Topaz)",
+        "Tight saturated 4-8 color core palette: orange, blue, white, black",
+        "Thick flat 3D-beveled window/button chrome, no gradients",
+        "Cheerful, toy-like chunky-pixel charm"
+      ],
+      "example": "Workbench 1.3/2.0/3.1 desktop; Deluxe Paint chrome; Amiga demoscene installer screens.",
+      "confuse_with": [
+        "ascii-terminal",
+        "teletext",
+        "y2k-futurism"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#a8a8a8",
+          "surface": "#ffffff",
+          "surface-2": "#d4d4d4",
+          "text": "#000000",
+          "text-muted": "#4a4a4a",
+          "primary": "#0055aa",
+          "accent": "#ff8800",
+          "bevel-light": "#ffffff",
+          "bevel-dark": "#555555",
+          "titlebar": "#0055aa"
+        },
+        "radius": {
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "pill": "0px"
+        },
+        "shadow": {
+          "bevel-out": "inset 2px 2px 0 #ffffff, inset -2px -2px 0 #555555",
+          "bevel-in": "inset -2px -2px 0 #ffffff, inset 2px 2px 0 #555555"
+        },
+        "blur": {},
+        "font": {
+          "sans": "'Topaz New', 'Press Start 2P', 'Courier New', monospace",
+          "display": "'Topaz New', 'Press Start 2P', monospace",
+          "mono": "'Topaz New', 'Courier New', monospace"
+        },
+        "text": {
+          "xs": "0.625rem",
+          "sm": "0.75rem",
+          "base": "0.875rem",
+          "lg": "1rem",
+          "xl": "1.25rem",
+          "2xl": "1.5rem",
+          "3xl": "2rem",
+          "4xl": "2.5rem",
+          "5xl": "3rem"
+        },
+        "space": {
+          "1": "4px",
+          "2": "8px",
+          "3": "12px",
+          "4": "16px",
+          "6": "24px",
+          "8": "32px",
+          "12": "48px",
+          "16": "64px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "steps(1, end)"
+        },
+        "extra": {
+          "titlebar-stripes": "repeating-linear-gradient(90deg, #ff8800 0 4px, #0055aa 4px 8px)",
+          "bg-image": "none"
+        }
+      }
+    },
+    {
+      "slug": "teletext",
+      "name": "Teletext",
+      "aliases": [
+        "Ceefax UI",
+        "videotex",
+        "viewdata graphics"
+      ],
+      "category": "niche",
+      "era": "1970s–90s",
+      "origin": "Broadcast teletext services - BBC Ceefax and ITV Oracle in the UK (1974 onward), French videotex - decoded by dedicated receiver chips through the 1990s.",
+      "traits": [
+        "Extremely low-res blocky mosaic character graphics",
+        "Strict 7-color palette (black + red/green/yellow/blue/magenta/cyan/white), no gradients",
+        "Monospaced blocky type only, no anti-aliasing",
+        "Page-number navigation motif"
+      ],
+      "example": "BBC Ceefax; ITV Oracle; French Minitel terminal screens; teletext subtitle overlays.",
+      "confuse_with": [
+        "ascii-terminal",
+        "ansi-bbs-art",
+        "amiga-workbench"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#000000",
+          "surface": "#000000",
+          "surface-2": "#1a1a1a",
+          "text": "#ffffff",
+          "text-muted": "#00ff00",
+          "primary": "#00ff00",
+          "red": "#ff0000",
+          "yellow": "#ffff00",
+          "blue": "#0000ff",
+          "magenta": "#ff00ff",
+          "cyan": "#00ffff",
+          "white": "#ffffff"
+        },
+        "radius": {
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "pill": "0px"
+        },
+        "shadow": {
+          "block": "none"
+        },
+        "blur": {},
+        "font": {
+          "sans": "'Bedstead', 'Courier New', monospace",
+          "display": "'Bedstead', 'Courier New', monospace",
+          "mono": "'Bedstead', 'Courier New', monospace"
+        },
+        "text": {
+          "xs": "0.875rem",
+          "sm": "1rem",
+          "base": "1.125rem",
+          "lg": "1.25rem",
+          "xl": "1.5rem",
+          "2xl": "1.875rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "3.75rem"
+        },
+        "space": {
+          "1": "8px",
+          "2": "16px",
+          "3": "20px",
+          "4": "24px",
+          "6": "32px",
+          "8": "40px",
+          "12": "56px",
+          "16": "72px",
+          "24": "96px"
+        },
+        "ease": {
+          "standard": "steps(1, end)"
+        },
+        "extra": {
+          "mosaic-block": "repeating-linear-gradient(0deg, currentColor 0 2px, transparent 2px 4px)",
+          "bg-image": "none"
+        }
+      }
+    },
+    {
+      "slug": "winamp-skin",
+      "name": "Winamp Skin",
+      "aliases": [
+        "skinnable media player UI",
+        "brushed-metal player chrome"
+      ],
+      "category": "niche",
+      "era": "late-1990s/early-2000s",
+      "origin": "Winamp's classic skin engine (1997 onward); a vast fan skinning economy produced thousands of brushed-metal and chrome hardware-panel skins through the early 2000s.",
+      "traits": [
+        "Brushed-metal or chrome-gradient panel chrome throughout",
+        "Tiny, pixel-precise controls (buttons, sliders, knobs)",
+        "Neon-green LED-style level meters/visualizer accents",
+        "Dense, more-controls-than-space skeuomorphic hardware-panel layout"
+      ],
+      "example": "Classic Winamp 2.x default skin; Winamp Skin Museum archive; Sonique-era hardware-panel skins.",
+      "confuse_with": [
+        "y2k-futurism",
+        "acid-graphics",
+        "amiga-workbench"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#0c0d10",
+          "surface": "#26292e",
+          "surface-2": "#34383f",
+          "text": "#d8dde3",
+          "text-muted": "#8b929c",
+          "primary": "#39ff6a",
+          "primary-dim": "#1c8f3b",
+          "accent": "#ffb347",
+          "led-red": "#ff4d4d",
+          "chrome-hi": "#eef1f4",
+          "chrome-lo": "#14161a"
+        },
+        "radius": {
+          "sm": "2px",
+          "md": "3px",
+          "lg": "6px",
+          "pill": "999px"
+        },
+        "shadow": {
+          "panel": "inset 0 1px 0 rgba(255,255,255,0.15), inset 0 -1px 0 rgba(0,0,0,0.6), 0 2px 4px rgba(0,0,0,0.5)",
+          "inset": "inset 0 2px 3px rgba(0,0,0,0.7), inset 0 -1px 0 rgba(255,255,255,0.06)",
+          "led": "0 0 6px rgba(57,255,106,0.8)"
+        },
+        "blur": {},
+        "font": {
+          "sans": "'Arial', 'Tahoma', sans-serif",
+          "display": "'Arial Narrow', 'Tahoma', sans-serif",
+          "mono": "'Fixedsys', 'Courier New', monospace"
+        },
+        "text": {
+          "xs": "0.625rem",
+          "sm": "0.6875rem",
+          "base": "0.75rem",
+          "lg": "0.875rem",
+          "xl": "1rem",
+          "2xl": "1.25rem",
+          "3xl": "1.75rem",
+          "4xl": "2.25rem",
+          "5xl": "3rem"
+        },
+        "space": {
+          "1": "2px",
+          "2": "4px",
+          "3": "6px",
+          "4": "10px",
+          "6": "16px",
+          "8": "22px",
+          "12": "32px",
+          "16": "48px",
+          "24": "72px"
+        },
+        "ease": {
+          "standard": "cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        "extra": {
+          "brushed-metal": "repeating-linear-gradient(180deg, #2d3037 0 1px, #24272c 1px 2px)",
+          "chrome-gradient": "linear-gradient(180deg, #eef1f4 0%, #9aa1ab 45%, #14161a 51%, #3a3e46 100%)",
+          "led-meter": "linear-gradient(90deg, #1c8f3b 0%, #39ff6a 70%, #ffb347 88%, #ff4d4d 100%)",
+          "bg-image": "none"
+        }
+      }
+    },
+    {
+      "slug": "ansi-bbs-art",
+      "name": "ANSI / BBS Art",
+      "aliases": [
+        "ANSI art",
+        "BBS splash art",
+        "TheDraw art",
+        "CP437 mosaic"
+      ],
+      "category": "niche",
+      "era": "1980s–90s",
+      "origin": "Dial-up bulletin board systems used ANSI escape codes and CP437 extended-ASCII to render splash screens and menus, drawn in TheDraw and traded by groups like ACiD and iCE through the 1980s-90s.",
+      "traits": [
+        "16-color ANSI/CP437 block-character art (half-blocks, shading glyphs)",
+        "Saturated primary/neon palette on black, no gradients",
+        "Blocky extended-ASCII border and shading characters (double-line boxes)",
+        "Monospaced type only, never anti-aliased"
+      ],
+      "example": "Classic BBS login/menu splash screens; ACiD/iCE Productions ANSI art packs; TheDraw-authored door-game menus.",
+      "confuse_with": [
+        "ascii-terminal",
+        "teletext",
+        "amiga-workbench"
+      ],
+      "flagship": true,
+      "tokens": {
+        "color": {
+          "bg": "#000000",
+          "surface": "#0a0a0a",
+          "surface-2": "#1c1c1c",
+          "text": "#c0c0c0",
+          "text-muted": "#808080",
+          "primary": "#ff5555",
+          "accent": "#55ffff",
+          "yellow": "#ffff55",
+          "green": "#55ff55",
+          "magenta": "#ff55ff",
+          "blue": "#5555ff",
+          "white": "#ffffff",
+          "red-dark": "#aa0000"
+        },
+        "radius": {
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "pill": "0px"
+        },
+        "shadow": {
+          "none": "none"
+        },
+        "blur": {},
+        "font": {
+          "sans": "'Perfect DOS VGA 437', 'Courier New', monospace",
+          "display": "'Perfect DOS VGA 437', 'Courier New', monospace",
+          "mono": "'Perfect DOS VGA 437', 'Courier New', monospace"
+        },
+        "text": {
+          "xs": "0.75rem",
+          "sm": "0.875rem",
+          "base": "1rem",
+          "lg": "1.125rem",
+          "xl": "1.375rem",
+          "2xl": "1.75rem",
+          "3xl": "2.25rem",
+          "4xl": "3rem",
+          "5xl": "3.75rem"
+        },
+        "space": {
+          "1": "1ch",
+          "2": "2ch",
+          "3": "3ch",
+          "4": "4ch",
+          "6": "6ch",
+          "8": "8ch",
+          "12": "12ch",
+          "16": "16ch",
+          "24": "24ch"
+        },
+        "ease": {
+          "standard": "steps(1, end)"
+        },
+        "extra": {
+          "box-double": "3px double #55ffff",
+          "shade-block": "repeating-linear-gradient(45deg, currentColor 0 1px, transparent 1px 3px)",
+          "bg-image": "none"
         }
       }
     }

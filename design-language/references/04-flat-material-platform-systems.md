@@ -1,34 +1,35 @@
 # Flat, Material & Platform Design Systems
 
-*22 styles in this family (3 flagship). Generated from `scripts/style_catalog.json` — the single source of truth.*
+*23 styles in this family (4 flagship). Generated from `scripts/style_catalog.json` — the single source of truth.*
 
 The mainstream working styles: flat design plus the vendor systems (Material 3, Fluent 2, Apple HIG) and enterprise systems (Carbon, Polaris, Ant, and friends). These come with real, documented token sets, component libraries, and accessibility baselines — the job is to honor the system's rules, not reinvent them.
 
 > **How to apply this family.** **When a project targets a named platform system, follow its published spec** (elevation, state layers, motion, spacing) rather than approximating. These are the safest defaults for products that need to feel native and accessible out of the box.
 
 ## Contents
-- [Flat Design](#flat-design) ⭐
-- [Fluent Design 2 (Fluent 2)](#fluent-design-2-fluent-2) ⭐
-- [Material Design 3 / Material You](#material-design-3--material-you) ⭐
 - [Adobe Spectrum](#adobe-spectrum)
 - [Analytics Dashboard](#analytics-dashboard)
+- [Android Holo](#android-holo) ⭐
 - [Ant Design](#ant-design)
 - [Apple HIG (pre-Liquid flat)](#apple-hig-pre-liquid-flat)
 - [Atlassian Design System](#atlassian-design-system)
 - [Base Web](#base-web)
 - [Carbon Design System](#carbon-design-system)
+- [Flat Design](#flat-design) ⭐
+- [Fluent Design 2 (Fluent 2)](#fluent-design-2-fluent-2) ⭐
 - [GOV.UK Design System](#govuk-design-system)
 - [Linear Style](#linear-style)
 - [Material Design (M2)](#material-design-m2)
+- [Material Design 3 / Material You](#material-design-3--material-you) ⭐
 - [Metro / Microsoft Design Language](#metro--microsoft-design-language)
 - [Modern Gradient SaaS](#modern-gradient-saas)
 - [Primer](#primer)
 - [Salesforce Lightning](#salesforce-lightning)
 - [Samsung One UI](#samsung-one-ui)
+- [shadcn/ui (New York)](#shadcnui-new-york)
 - [Shopify Polaris](#shopify-polaris)
 - [U.S. Web Design System](#us-web-design-system)
 - [Vercel Geist](#vercel-geist)
-- [shadcn/ui (New York)](#shadcnui-new-york)
 
 ---
 
@@ -425,5 +426,22 @@ The mainstream working styles: flat design plus the vendor systems (Material 3, 
 **Reference example.** shadcn/ui showcase; Vercel/Cal.com-style apps.
 
 **Don't confuse with:** minimalism, geist, linear-dark.
+
+---
+
+### Android Holo  ⭐ *flagship — full spec in [00-flagship-implementation-specs/android-holo.md](00-flagship-implementation-specs/android-holo.md)*
+*Aliases:* Holo, Honeycomb UI, Ice Cream Sandwich UI  
+*Slug:* `android-holo` · *Era:* 2011–2014
+
+**Origin.** Google's Android 3.0 Honeycomb (2011); carried through Ice Cream Sandwich and Jelly Bean until Material Design replaced it in 2014.
+
+**Defining traits.**
+- Near-black backgrounds, minimal flat chrome
+- Single glowing cyan/holo-blue accent for all interactive highlights
+- Thin geometric condensed sans type; glow (not shadow) substitutes for elevation
+
+**Reference example.** Android 3.0-4.4 stock UI; Google Now on Jelly Bean; Holo Light/Dark system themes.
+
+**Don't confuse with:** material-design, material-design-3.
 
 ---

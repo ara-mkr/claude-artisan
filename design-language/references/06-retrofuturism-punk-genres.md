@@ -1,42 +1,43 @@
 # Retrofuturism & Speculative-Fiction Genres
 
-*30 styles in this family (7 flagship). Generated from `scripts/style_catalog.json` — the single source of truth.*
+*31 styles in this family (8 flagship). Generated from `scripts/style_catalog.json` — the single source of truth.*
 
 How different eras imagined the future — cyberpunk, synthwave, Y2K, Frutiger Aero, solarpunk, and the whole '-punk' family (steam/diesel/atom/cassette). Each encodes a specific decade's optimism or dread. They're highly evocative and very palette/texture-driven.
 
 > **How to apply this family.** **Nail the era's tech-materials and palette first** — neon-on-black for cyberpunk, glossy aqua for Frutiger Aero, sunset-grid for synthwave. Glow, grain, and scanlines are signature but must respect `prefers-reduced-motion` and never bury body-text contrast.
 
 ## Contents
-- [Cyberpunk](#cyberpunk) ⭐
-- [Frutiger Aero](#frutiger-aero) ⭐
-- [Lunarpunk](#lunarpunk) ⭐
-- [Solarpunk](#solarpunk) ⭐
-- [Synthwave / Outrun](#synthwave--outrun) ⭐
-- [Vaporwave](#vaporwave) ⭐
-- [Y2K Futurism](#y2k-futurism) ⭐
 - [Atompunk](#atompunk)
 - [Biopunk](#biopunk)
 - [Cassette Futurism](#cassette-futurism)
 - [Chromecore](#chromecore)
 - [Clockpunk](#clockpunk)
 - [Cyberprep](#cyberprep)
+- [Cyberpunk](#cyberpunk) ⭐
 - [Decopunk](#decopunk)
 - [Dieselpunk](#dieselpunk)
 - [Dreampunk](#dreampunk)
 - [Formicapunk](#formicapunk)
+- [Frutiger Aero](#frutiger-aero) ⭐
 - [Googie](#googie)
 - [Laserwave / Darksynth](#laserwave--darksynth)
+- [Lunarpunk](#lunarpunk) ⭐
 - [McBling](#mcbling)
 - [Nanopunk](#nanopunk)
 - [Raygun Gothic](#raygun-gothic)
 - [Seapunk](#seapunk)
 - [Silicon Dreams](#silicon-dreams)
 - [Silkpunk](#silkpunk)
+- [Solarpunk](#solarpunk) ⭐
 - [Space Age Pop](#space-age-pop)
 - [Steampunk](#steampunk)
 - [Stonepunk](#stonepunk)
+- [Synthwave / Outrun](#synthwave--outrun) ⭐
+- [Teslapunk](#teslapunk) ⭐
 - [Tidalpunk](#tidalpunk)
+- [Vaporwave](#vaporwave) ⭐
 - [Vectordelia](#vectordelia)
+- [Y2K Futurism](#y2k-futurism) ⭐
 
 ---
 
@@ -577,5 +578,18 @@ How different eras imagined the future — cyberpunk, synthwave, Y2K, Frutiger A
 **Reference example.** Mid-2000s tech ads; Windows Vista promo art.
 
 **Don't confuse with:** frutiger-aero, y2k-futurism.
+
+---
+
+### Teslapunk  ⭐ *flagship — full spec in [00-flagship-implementation-specs/teslapunk.md](00-flagship-implementation-specs/teslapunk.md)*
+*Slug:* `teslapunk` · *Era:* 1890s–1920s (imagined future, revival ongoing)
+
+*Aliases:* electropunk, wireless-age retrofuturism, arc-light futurism
+
+**Origin.** Retrofuturist genre built around Nikola Tesla-era electrical imagining — the turn-of-the-century dream of a "wireless electrical future" powered by high-voltage coils, arc lightning, and wireless power transmission (Wardenclyffe Tower, the Tesla coil).
+
+- Crackling blue-white arc-lightning motifs over deep midnight-blue backgrounds
+- Polished copper and brass coil detailing
+- Glowing filament/vacuum-tube light sources; wireless-electrical-future optimism
 
 ---

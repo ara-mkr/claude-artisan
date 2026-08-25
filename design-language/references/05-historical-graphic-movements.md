@@ -1,6 +1,6 @@
 # Historical Graphic & Art Movements
 
-*28 styles in this family (9 flagship). Generated from `scripts/style_catalog.json` — the single source of truth.*
+*38 styles in this family (19 flagship). Generated from `scripts/style_catalog.json` — the single source of truth.*
 
 Movements from art and design history — Bauhaus, Swiss, De Stijl, Art Deco, Memphis, Pop Art and more. A client asking for one of these wants the UI to *evoke an era*, so accuracy to the movement's actual principles (grid logic, palette, type, motif) matters more than any modern UI convention.
 
@@ -8,29 +8,39 @@ Movements from art and design history — Bauhaus, Swiss, De Stijl, Art Deco, Me
 
 ## Contents
 - [Art Deco](#art-deco) ⭐
-- [Bauhaus](#bauhaus) ⭐
-- [Constructivism](#constructivism) ⭐
-- [De Stijl / Neoplasticism](#de-stijl--neoplasticism) ⭐
-- [Fauvism](#fauvism) ⭐
-- [Memphis Design](#memphis-design) ⭐
-- [Pop Art](#pop-art) ⭐
-- [Sumi-e (Japanese Ink Wash)](#sumi-e-japanese-ink-wash) ⭐
-- [Swiss / International Typographic Style](#swiss--international-typographic-style) ⭐
 - [Art Nouveau](#art-nouveau)
 - [Arts & Crafts](#arts--crafts)
 - [Baroque / Rococo](#baroque--rococo)
+- [Bauhaus](#bauhaus) ⭐
 - [Blackletter / Gothic Type](#blackletter--gothic-type)
+- [Byzantine Mosaic](#byzantine-mosaic) ⭐
+- [Chalkboard Lettering](#chalkboard-lettering) ⭐
+- [Constructivism](#constructivism) ⭐
+- [Cubism](#cubism) ⭐
 - [Dada](#dada)
+- [Daguerreotype](#daguerreotype) ⭐
+- [De Stijl / Neoplasticism](#de-stijl--neoplasticism) ⭐
 - [Egyptian / Ancient Revival](#egyptian--ancient-revival)
+- [Fauvism](#fauvism) ⭐
+- [Folk Art / Naive Art](#folk-art--naive-art) ⭐
 - [Futurism (Italian)](#futurism-italian)
 - [Illuminated Manuscript](#illuminated-manuscript)
+- [Kintsugi](#kintsugi) ⭐
+- [Memphis Design](#memphis-design) ⭐
 - [Mid-Century Modern](#mid-century-modern)
+- [Neoclassicism](#neoclassicism) ⭐
 - [Op Art](#op-art)
+- [Persian Miniature](#persian-miniature) ⭐
+- [Pop Art](#pop-art) ⭐
+- [Populuxe](#populuxe) ⭐
 - [Postmodern Graphic Design](#postmodern-graphic-design)
+- [Pre-Raphaelite](#pre-raphaelite) ⭐
 - [Psychedelic Art](#psychedelic-art)
 - [Punk Zine / Cut-and-Paste](#punk-zine--cut-and-paste)
 - [Streamline Moderne](#streamline-moderne)
+- [Sumi-e (Japanese Ink Wash)](#sumi-e-japanese-ink-wash) ⭐
 - [Suprematism](#suprematism)
+- [Swiss / International Typographic Style](#swiss--international-typographic-style) ⭐
 - [Ukiyo-e](#ukiyo-e)
 - [Victorian](#victorian)
 - [Vienna Secession](#vienna-secession)
@@ -539,5 +549,180 @@ Movements from art and design history — Bauhaus, Swiss, De Stijl, Art Deco, Me
 **Reference example.** WPA national park posters; vintage airline/travel posters.
 
 **Don't confuse with:** mid-century-modern, risograph.
+
+---
+
+### Byzantine Mosaic  ⭐ *flagship — full spec in [00-flagship-implementation-specs/byzantine-mosaic.md](00-flagship-implementation-specs/byzantine-mosaic.md)*
+*Aliases:* Byzantine art, gold-ground mosaic, tesserae mosaic  
+*Slug:* `byzantine-mosaic` · *Era:* 4th–15th century
+
+**Origin.** Eastern Roman (Byzantine) Empire; sacred mosaic decoration of churches from Ravenna to Constantinople.
+
+**Defining traits.**
+- Gold-ground tesserae backgrounds with luminous, shimmering fields
+- Jewel-toned glass tile colors: deep sapphire, emerald, ruby
+- Rigid, frontal, hieratic figures with almond eyes
+- Geometric tessellated borders framing every panel
+
+**Reference example.** San Vitale mosaics, Ravenna; Hagia Sophia apse mosaics.
+
+**Don't confuse with:** persian-miniature, art-nouveau, maximalism.
+
+---
+
+### Chalkboard Lettering  ⭐ *flagship — full spec in [00-flagship-implementation-specs/chalkboard-lettering.md](00-flagship-implementation-specs/chalkboard-lettering.md)*
+*Aliases:* chalk art, cafe chalkboard style, hand-lettered chalk  
+*Slug:* `chalkboard-lettering` · *Era:* 20th century–present (modern chalk-art revival)
+
+**Origin.** Café and market chalkboard signage, revived as a hand-lettering art form in the 2010s.
+
+**Defining traits.**
+- Matte near-black or slate backgrounds with textured chalk-dust strokes
+- Playful hand-drawn display lettering with varied stroke weight
+- Doodled flourishes, underlines, and borders framing text
+- Slightly uneven, hand-drawn edges on every shape
+
+**Reference example.** Dana Tanamachi chalk lettering; neighborhood café menu boards.
+
+**Don't confuse with:** folk-art-naive, grunge, punk-diy.
+
+---
+
+### Cubism  ⭐ *flagship — full spec in [00-flagship-implementation-specs/cubism.md](00-flagship-implementation-specs/cubism.md)*
+*Aliases:* synthetic cubism, papier collé, faceted design  
+*Slug:* `cubism` · *Era:* 1907–1920s
+
+**Origin.** Paris, Pablo Picasso and Georges Braque, developing from analytic cubism's monochrome fracturing into synthetic cubism's collaged, multi-colored planes.
+
+**Defining traits.**
+- Fragmented, overlapping geometric planes viewed from multiple simultaneous perspectives
+- Muted earthy ground (ochre, umber, black) punctuated by bolder collage color
+- Thin black contour lines separating each plane, planes overlapping at odd angles
+
+**Reference example.** Picasso's *Three Musicians* and *Still Life with Chair Caning*; Braque's papier collé compositions.
+
+**Don't confuse with:** art-deco, constructivism, memphis-design.
+
+---
+
+### Daguerreotype  ⭐ *flagship — full spec in [00-flagship-implementation-specs/daguerreotype.md](00-flagship-implementation-specs/daguerreotype.md)*
+*Aliases:* daguerrean portrait style, early photographic plate, tintype-adjacent  
+*Slug:* `daguerreotype` · *Era:* 1839–1860s
+
+**Origin.** Earliest commercially viable photographic process, invented by Louis Daguerre; formal studio portraiture in silver-plated copper.
+
+**Defining traits.**
+- Silvery monochrome tonal range with warm sepia-silver undertone
+- Soft vignette falloff darkening toward the edges
+- Oval or gilt-edge framing motifs around portraits and cards
+- Quiet, formal stillness — no grain, scratches, or VHS/CRT artifacts
+
+**Reference example.** Southworth & Hawes studio portraits; early 1840s American daguerreotype cases.
+
+**Don't confuse with:** vhs-glitch, vintage-print, grunge.
+
+---
+
+### Folk Art / Naive Art  ⭐ *flagship — full spec in [00-flagship-implementation-specs/folk-art-naive.md](00-flagship-implementation-specs/folk-art-naive.md)*
+*Aliases:* naive art, outsider folk painting, self-taught art  
+*Slug:* `folk-art-naive` · *Era:* 18th–20th century
+
+**Origin.** Self-taught, untrained visual traditions worldwide — rural painters, sign-makers, and craftspeople outside academic art institutions.
+
+**Defining traits.**
+- Flattened perspective with no attempt at photographic realism
+- Bold, saturated flat color fields
+- Decorative repeating motifs: flowers, animals, everyday scenes
+- Thick, confident hand-drawn outlines and warm handmade charm
+
+**Reference example.** Grandma Moses farm scenes; Henri Rousseau jungle paintings; Pennsylvania Dutch hex signs.
+
+**Don't confuse with:** chalkboard-lettering, memphis-design, psychedelic-art.
+
+---
+
+### Kintsugi  ⭐ *flagship — full spec in [00-flagship-implementation-specs/kintsugi.md](00-flagship-implementation-specs/kintsugi.md)*
+*Aliases:* golden joinery, kintsukuroi  
+*Slug:* `kintsugi` · *Era:* 15th century–present
+
+**Origin.** Japanese art of repairing broken ceramics with gold-dusted lacquer (urushi), rooted in wabi-sabi philosophy.
+
+**Defining traits.**
+- Dark matte ceramic/glaze surfaces (charcoal, near-black) as the base material
+- Luminous gold seam lines marking every join, division, or repair — imperfection as a visible feature
+- Warm charcoal-and-gold palette only, with slightly irregular hand-drawn seam paths
+
+**Reference example.** Muromachi-period repaired tea bowls (chawan) in the Freer Gallery and Tokyo National Museum collections.
+
+**Don't confuse with:** zen-wabisabi, ukiyo-e, dark-academia.
+
+---
+
+### Neoclassicism  ⭐ *flagship — full spec in [00-flagship-implementation-specs/neoclassicism.md](00-flagship-implementation-specs/neoclassicism.md)*
+*Aliases:* neoclassical design, Greco-Roman revival  
+*Slug:* `neoclassicism` · *Era:* 1760s–1830s
+
+**Origin.** 18th-century European revival of Greco-Roman art and architecture, prompted by the excavations of Pompeii and Herculaneum.
+
+**Defining traits.**
+- Strict symmetric composition, centered layouts
+- Column/pediment motifs used as structural framing, not decoration
+- Cream/marble-white surfaces with muted gold and deep ink accents; serif type evoking carved stone
+
+**Reference example.** The Panthéon, Paris; Jacques-Louis David's history paintings; Wedgwood's Jasperware relief medallions.
+
+**Don't confuse with:** baroque-rococo, egyptian-ancient-revival, victorian.
+
+---
+
+### Persian Miniature  ⭐ *flagship — full spec in [00-flagship-implementation-specs/persian-miniature.md](00-flagship-implementation-specs/persian-miniature.md)*
+*Aliases:* Persianate manuscript painting, Timurid/Safavid miniature, Islamic manuscript illustration  
+*Slug:* `persian-miniature` · *Era:* 13th–17th century
+
+**Origin.** Persianate manuscript painting tradition across Timurid, Safavid, and Mughal courts.
+
+**Defining traits.**
+- Dense, intricate detail across flattened, multi-perspective compositions
+- Jewel-toned mineral pigments: lapis blue, vermillion, gold leaf
+- Ornamental floral (islimi) borders framing every panel
+- Fine, precise linework and delicate figure rendering
+
+**Reference example.** Shahnameh manuscript illustrations; Behzad's court scenes.
+
+**Don't confuse with:** byzantine-mosaic, art-nouveau, maximalism.
+
+---
+
+### Populuxe  ⭐ *flagship — full spec in [00-flagship-implementation-specs/populuxe.md](00-flagship-implementation-specs/populuxe.md)*
+*Aliases:* atomic populuxe, jet-age consumer style, boomerang modern  
+*Slug:* `populuxe` · *Era:* 1950s–early 1960s
+
+**Origin.** Postwar American consumer design — the optimistic mass-market graphic language of appliance ads, diner menus, and car showrooms during the atomic-age boom (term coined by Thomas Hine).
+
+**Defining traits.**
+- Two-tone pastel blocking (turquoise/pink/coral/mint) on warm cream, trimmed in chrome silver
+- Atomic starburst and boomerang accent shapes used sparingly as optimistic punctuation
+- Bold italic wedge-shaped display type evoking tailfins and forward motion
+
+**Reference example.** 1950s Frigidaire and Chevrolet print ads; Googie coffee-shop signage; boomerang-pattern Formica.
+
+**Don't confuse with:** googie, streamline-moderne, mid-century-modern.
+
+---
+
+### Pre-Raphaelite  ⭐ *flagship — full spec in [00-flagship-implementation-specs/pre-raphaelite.md](00-flagship-implementation-specs/pre-raphaelite.md)*
+*Aliases:* Pre-Raphaelite Brotherhood style, PRB aesthetic  
+*Slug:* `pre-raphaelite` · *Era:* 1848–1880s
+
+**Origin.** England, the Pre-Raphaelite Brotherhood (Rossetti, Millais, Holman Hunt, Burne-Jones) — a rejection of academic painting in favor of jewel-toned color and minute botanical detail.
+
+**Defining traits.**
+- Deep saturated jewel-tone palette (emerald, crimson, gold), built up like glazed paint
+- Dense, specific botanical motifs framing content, not repeating as flat pattern
+- Flowing organic linework (hair, vines, drapery) softening hard edges; medieval-romantic mood
+
+**Reference example.** Rossetti's *Proserpine* and *Beata Beatrix*; Millais's *Ophelia*; Burne-Jones's *The Golden Stairs*.
+
+**Don't confuse with:** art-nouveau, arts-and-crafts, victorian.
 
 ---
